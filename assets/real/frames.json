@@ -1,0 +1,3388 @@
+[
+ {
+  "_superseded": "Replaces the 5 November preview-frame audit (38 YouTube thumbnails). Built by lab/real/build_map.py from rightway-media-library/analysis/catalogue/*.json and the picture map in assets/real/AUDIT.md. Stills are cut from the full YouTube downloads; re-take them from the school's original files before launch."
+ },
+ {
+  "id": "v02-drone-building-front-road",
+  "video": "V02",
+  "t": 19.6,
+  "kind": "still",
+  "what": "Drone view along the front of the building, with the road and the compound gate behind",
+  "who": "a few adults and children far away, not recognisable",
+  "plate": "The school building from the air · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "வானிலிருந்து பள்ளிக் கட்டடம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Aerial view along the front of a two-storey school building, with the compound wall, the road and trees behind",
+  "altTa": "இரண்டு மாடிப் பள்ளிக் கட்டடத்தின் முன்பக்கம், சுற்றுச்சுவர், சாலை, மரங்கள்: வானிலிருந்து",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 860,
+    "y": 390,
+    "w": 160,
+    "h": 175,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 55,
+   "y": 45
+  },
+  "files": [
+   "v02-drone-building-front-road-1600.webp",
+   "v02-drone-building-front-road-1280.webp",
+   "v02-drone-building-front-road-720.webp",
+   "v02-drone-building-front-road-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-opening",
+   "about",
+   "glance",
+   "contact"
+  ],
+  "reviewOnly": false,
+  "reason": "Old sign blurred (rule 4). Wide view of the campus and the approach road.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=19s"
+ },
+ {
+  "id": "v06-boy-walks-in-at-the-gate",
+  "video": "V06",
+  "t": 72.0,
+  "kind": "still",
+  "what": "Seen from behind, a boy in a white kurta and cap walks through the open school gate onto the ground; the school building, the decorated stage and the running track lie ahead in morning sun.",
+  "who": "1 boy from behind (no face); a few tiny figures at the stage",
+  "plate": "A boy walks in through the school gate on Sports Meet day · 12 January 2019",
+  "plateTa": "விளையாட்டு விழா நாளில் ஒரு மாணவன் பள்ளி வாயில் வழியே உள்ளே செல்கிறான் · 12 ஜனவரி 2019",
+  "alt": "Seen from behind, a boy in white walks through the open gate onto the school ground; the building and a decorated stage are ahead",
+  "altTa": "பின்புறத்திலிருந்து: வெள்ளை உடையில் ஒரு சிறுவன் திறந்த வாயில் வழியே மைதானத்துக்குள் நடக்கிறான்; முன்னே கட்டடமும் அலங்கார மேடையும்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 42,
+   "y": 70
+  },
+  "files": [
+   "v06-boy-walks-in-at-the-gate-1600.webp",
+   "v06-boy-walks-in-at-the-gate-1280.webp",
+   "v06-boy-walks-in-at-the-gate-720.webp",
+   "v06-boy-walks-in-at-the-gate-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-1",
+   "our-years",
+   "admissions"
+  ],
+  "reviewOnly": false,
+  "reason": "The only real arrival-at-the-gate picture in V06/V10, and a back view. Honest plate: 'Sports Meet · 12 January 2019' (a festival day, not an ordinary day). He is a primary-age boy, not a KG child: words must not say LKG.",
+  "notes": "Adversarial check 5 Nov: plate said 'Sports Meet morning'; the time of day is not known, so now 'Sports Meet day'.",
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=72s"
+ },
+ {
+  "id": "v02-drone-steps-children",
+  "video": "V02",
+  "t": 45.0,
+  "kind": "still",
+  "what": "From above: children with school bags climb the front steps into the building; a woman in grey goes in with them",
+  "who": "about 25 children (boys and girls) from behind and above, 1 woman",
+  "plate": "Children go in up the front steps · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மாணவர்கள் முன்படிகளில் ஏறி உள்ளே செல்கின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "From above, children with school bags climb the front steps into the building; a woman goes in with them",
+  "altTa": "மேலிருந்து: பள்ளிப் பைகளுடன் குழந்தைகள் முன்படிகளில் ஏறிக் கட்டடத்துக்குள் செல்கின்றனர்; ஒரு பெண்ணும் உடன் செல்கிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 420,
+   "y": 0,
+   "w": 1500,
+   "h": 844
+  },
+  "blur": [],
+  "focal": {
+   "x": 30,
+   "y": 55
+  },
+  "files": [
+   "v02-drone-steps-children-1280.webp",
+   "v02-drone-steps-children-720.webp",
+   "v02-drone-steps-children-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-1",
+   "admissions",
+   "about"
+  ],
+  "reviewOnly": false,
+  "reason": "Best public still for Stop 1: backs, groups, going in for the morning. No parent.",
+  "notes": "Extraction check 5 Nov: the woman cannot be shown to be a teacher; alt says \"a woman\".",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=45s"
+ },
+ {
+  "id": "v02-auto-kg-girl-boy",
+  "video": "V02",
+  "t": 16.5,
+  "kind": "still",
+  "what": "A small girl and a small boy in white walk in with their school bags beside the compound wall",
+  "who": "1 girl, 1 boy (KG age); the girl's face is large in the source shot",
+  "plate": "Two small children arrive with their bags · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "இரண்டு சிறு குழந்தைகள் பைகளுடன் வருகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A small girl and a small boy in white walk in with their school bags beside the compound wall",
+  "altTa": "வெள்ளை உடையில் ஒரு சிறுமியும் ஒரு சிறுவனும் பள்ளிப் பைகளுடன் சுற்றுச்சுவர் அருகே உள்ளே வருகின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v02-auto-kg-girl-boy-1600.webp",
+   "v02-auto-kg-girl-boy-1280.webp",
+   "v02-auto-kg-girl-boy-720.webp",
+   "v02-auto-kg-girl-boy-1280.jpg"
+  ],
+  "allowedPages": [
+   "admissions",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "Public alternative for Stop 1 with no parent. The source shot is already close; on the walk prefer the wider steps still at 45.0 s.",
+  "notes": "Extraction check 5 Nov: no auto-rickshaw is visible in the chosen frame; alt corrected.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=16s"
+ },
+ {
+  "id": "v02-corridor-empty-1",
+  "video": "V02",
+  "t": 213.0,
+  "kind": "still",
+  "what": "An empty upstairs corridor, open on one side to the courtyard",
+  "who": "no one",
+  "plate": "An upstairs corridor · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மேல்மாடித் தாழ்வாரம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "An empty upstairs corridor with classroom doors on the left, open to the courtyard on the right",
+  "altTa": "இடப்புறம் வகுப்பறைக் கதவுகள், வலப்புறம் முற்றம் நோக்கித் திறந்த, ஆளில்லாத மேல்மாடித் தாழ்வாரம்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 60,
+   "y": 50
+  },
+  "files": [
+   "v02-corridor-empty-1-1600.webp",
+   "v02-corridor-empty-1-1280.webp",
+   "v02-corridor-empty-1-720.webp",
+   "v02-corridor-empty-1-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-2"
+  ],
+  "reviewOnly": false,
+  "reason": "Still from the forward dolly at 210.4-215.8 s. There is no noticeboard, so Stop 2 'the school's past' needs another picture or type alone.",
+  "notes": "Adversarial check 5 Nov: a door sign reading 'VI B' is legible at the left. It is a class label, not an event ordinal; words beside this picture must not give a class or age that clashes with it.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=213s"
+ },
+ {
+  "id": "v10-arabic-day-poster-classroom-words",
+  "video": "V10",
+  "t": 1500.0,
+  "kind": "still",
+  "what": "Close-up of a child's hand-coloured poster of a classroom (desk, bag, pencil case, pencils, ruler, book, notebook, chair), each object labelled with an Arabic word on a small card.",
+  "who": "nobody (no face; no hand in this exact frame)",
+  "plate": "A child's poster: classroom words in Arabic · World Arabic Day · 3 December 2018",
+  "plateTa": "ஒரு மாணவரின் சுவரொட்டி: அரபியில் வகுப்பறைச் சொற்கள் · உலக அரபு மொழி தினம் · 3 டிசம்பர் 2018",
+  "alt": "A hand-coloured poster of a classroom desk, bag, pencils and books, each labelled in Arabic",
+  "altTa": "மேசை, பை, பென்சில்கள், புத்தகங்கள் வரைந்து வண்ணம் தீட்டி, ஒவ்வொன்றுக்கும் அரபிப் பெயர் எழுதிய சுவரொட்டி",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 270,
+   "y": 0,
+   "w": 1650,
+   "h": 928
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v10-arabic-day-poster-classroom-words-1600.webp",
+   "v10-arabic-day-poster-classroom-words-1280.webp",
+   "v10-arabic-day-poster-classroom-words-720.webp",
+   "v10-arabic-day-poster-classroom-words-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-2",
+   "islamic-education",
+   "curriculum",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Best Stop 2 picture: real children's work, no faces. Handheld; 1499.5-1500.5 s is steadiest. Soft source: show at 960 CSS px or less.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=3u1Vl2EPfAM&t=1500s"
+ },
+ {
+  "id": "v02-quran-girls-seated-wide",
+  "video": "V02",
+  "t": 398.0,
+  "kind": "still",
+  "what": "Rows of girls in white sit on the floor of the hall, reading",
+  "who": "about 50 girls; a woman teacher from behind",
+  "plate": "Girls read the Qur'an together · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மாணவிகள் ஒன்றாகக் குர்ஆன் ஓதுகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Rows of girls in white sit on the floor of a hall, bent over the books in their hands",
+  "altTa": "வெள்ளை உடையில் மாணவிகள் வரிசையாகத் தரையில் அமர்ந்து புத்தகங்களிலிருந்து படிக்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 55,
+   "y": 60
+  },
+  "files": [
+   "v02-quran-girls-seated-wide-1600.webp",
+   "v02-quran-girls-seated-wide-1280.webp",
+   "v02-quran-girls-seated-wide-720.webp",
+   "v02-quran-girls-seated-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-3",
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Best Stop 3 still (girls): pair it with v02-quran-boys-seated-wide.",
+  "notes": "Extraction check 5 Nov: no book stands are visible; alt corrected.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=398s"
+ },
+ {
+  "id": "v02-quran-boys-seated-wide",
+  "video": "V02",
+  "t": 357.0,
+  "kind": "still",
+  "what": "Rows of boys sit cross-legged on the floor of a hall with books",
+  "who": "about 40 boys",
+  "plate": "Boys read the Qur'an together · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மாணவர்கள் ஒன்றாகக் குர்ஆன் ஓதுகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Rows of boys in white caps sit cross-legged on the floor of a hall with their books",
+  "altTa": "வெள்ளைத் தொப்பி அணிந்த மாணவர்கள் வரிசையாகத் தரையில் சம்மணமிட்டு அமர்ந்துள்ளனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v02-quran-boys-seated-wide-1600.webp",
+   "v02-quran-boys-seated-wide-1280.webp",
+   "v02-quran-boys-seated-wide-720.webp",
+   "v02-quran-boys-seated-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-3",
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Best Stop 3 still (boys): seated, wide, at floor height.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=357s"
+ },
+ {
+  "id": "v02-quran-girl-hands",
+  "video": "V02",
+  "t": 402.0,
+  "kind": "still",
+  "what": "A girl follows the lines of the Qur'an with her finger",
+  "who": "hands and head-covering only",
+  "plate": "Following the lines with a finger · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "விரலால் வரிகளைத் தொடர்ந்து படித்தல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A girl's finger follows the lines of an open book",
+  "altTa": "ஒரு மாணவியின் விரல் திறந்த புத்தகத்தின் வரிகளைத் தொடர்கிறது",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-quran-girl-hands-1600.webp",
+   "v02-quran-girl-hands-1280.webp",
+   "v02-quran-girl-hands-720.webp",
+   "v02-quran-girl-hands-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-3",
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Hands only.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=402s"
+ },
+ {
+  "id": "v02-class-boys-teacher-front",
+  "video": "V02",
+  "t": 202.0,
+  "kind": "still",
+  "what": "A primary class of boys at desks while a woman teacher explains at the board",
+  "who": "about 8 boys from behind, 1 teacher at the far end",
+  "plate": "A lesson · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "ஒரு பாடவேளை · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A woman teacher explains at the board while boys at desks listen, seen from the back of the class",
+  "altTa": "வகுப்பின் பின்புறத்திலிருந்து: ஆசிரியை கரும்பலகை அருகே விளக்குகிறார், மாணவர்கள் மேசைகளில் கவனிக்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 40,
+   "y": 50
+  },
+  "files": [
+   "v02-class-boys-teacher-front-1600.webp",
+   "v02-class-boys-teacher-front-1280.webp",
+   "v02-class-boys-teacher-front-720.webp",
+   "v02-class-boys-teacher-front-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-4",
+   "curriculum",
+   "academics",
+   "faculty"
+  ],
+  "reviewOnly": false,
+  "reason": "Best Stop 4 'explaining' still: from the back of the class at a child's height.",
+  "notes": "Adversarial check 5 Nov: Hindi letters are on the board/page (Dec 2022). Never state from this picture which languages are taught today: ask the school (data-supply).",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=202s"
+ },
+ {
+  "id": "v02-class-girls-desks",
+  "video": "V02",
+  "t": 218.0,
+  "kind": "still",
+  "what": "Girls in white sit at desks and listen",
+  "who": "about 7 girls; 2 faces medium-close",
+  "plate": "Listening in class · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "வகுப்பில் கவனித்தல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Girls in white sit at desks and look towards the front of the class",
+  "altTa": "வெள்ளை உடையில் மாணவிகள் மேசைகளில் அமர்ந்து முன்னோக்கிக் கவனிக்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 1400,
+    "y": 820,
+    "w": 235,
+    "h": 65,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 55,
+   "y": 55
+  },
+  "files": [
+   "v02-class-girls-desks-1600.webp",
+   "v02-class-girls-desks-1280.webp",
+   "v02-class-girls-desks-720.webp",
+   "v02-class-girls-desks-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-4",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "Girl pair for Stop 4. Never repeat the 2023 caption about separate classrooms as copy (data-supply).",
+  "notes": "Adversarial check 5 Nov: letters scratched on the front desk (bottom right, 'LAAI...') could be part of a child's name: soft blur added.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=218s"
+ },
+ {
+  "id": "v10-girl-explains-her-poster",
+  "video": "V10",
+  "t": 1460.0,
+  "kind": "still",
+  "what": "A girl in hijab points to a classroom poster with Arabic labels while speaking into a handheld microphone, by a white wall.",
+  "who": "1 girl, side view, face visible, not filling the frame",
+  "plate": "A girl explains a poster · World Arabic Day · 3 December 2018",
+  "plateTa": "ஒரு மாணவி சுவரொட்டியை விளக்குகிறார் · உலக அரபு மொழி தினம் · 3 டிசம்பர் 2018",
+  "alt": "A girl in a headscarf points to a classroom poster with Arabic labels while speaking into a microphone",
+  "altTa": "தலைமுக்காடு அணிந்த ஒரு மாணவி, அரபிப் பெயர்கள் கொண்ட சுவரொட்டியைச் சுட்டிக்காட்டி ஒலிவாங்கியில் பேசுகிறார்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 1080
+  },
+  "blur": [
+   {
+    "x": 990,
+    "y": 680,
+    "w": 270,
+    "h": 60,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 60,
+   "y": 45
+  },
+  "files": [
+   "v10-girl-explains-her-poster-1600.webp",
+   "v10-girl-explains-her-poster-1280.webp",
+   "v10-girl-explains-her-poster-720.webp",
+   "v10-girl-explains-her-poster-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-4",
+   "islamic-education",
+   "academics",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Honest 'explaining' picture: a pupil explains a poster at World Arabic Day. Pair with v10-boy-explains-hand-poster. Words must not call it a class lesson.",
+  "notes": "Adversarial check 5 Nov: plate/alt said 'her poster'; the picture does not show whose poster it is, so now 'a poster'.",
+  "youtube": "https://www.youtube.com/watch?v=3u1Vl2EPfAM&t=1460s"
+ },
+ {
+  "id": "v10-boy-explains-hand-poster",
+  "video": "V10",
+  "t": 1724.0,
+  "kind": "still",
+  "what": "A boy in a white cap points to a poster of a hand with Arabic words on the fingers while speaking into a microphone; a man in white holds the poster up; a shapes poster beside it.",
+  "who": "1 boy (side view); 1 adult man holding the poster (face cropped out)",
+  "plate": "A boy explains a poster · World Arabic Day · 3 December 2018",
+  "plateTa": "ஒரு மாணவன் சுவரொட்டியை விளக்குகிறான் · உலக அரபு மொழி தினம் · 3 டிசம்பர் 2018",
+  "alt": "A boy in a white cap points to a poster of a hand with Arabic words on the fingers while speaking into a microphone",
+  "altTa": "வெள்ளைத் தொப்பி அணிந்த ஒரு மாணவன், விரல்களில் அரபிச் சொற்கள் எழுதிய கை வரைபடத்தைச் சுட்டிக்காட்டிப் பேசுகிறான்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 270,
+   "y": 120,
+   "w": 1650,
+   "h": 960
+  },
+  "blur": [],
+  "focal": {
+   "x": 40,
+   "y": 45
+  },
+  "files": [
+   "v10-boy-explains-hand-poster-1600.webp",
+   "v10-boy-explains-hand-poster-1280.webp",
+   "v10-boy-explains-hand-poster-720.webp",
+   "v10-boy-explains-hand-poster-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-4",
+   "islamic-education",
+   "academics",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Boy pair for the girl above. Crop starts at y 120 to remove the adult's face. Shot about 1690-1789 s.",
+  "notes": "Adversarial check 5 Nov: plate said 'his poster'; now 'a poster' (an adult holds it; whose work it is is not shown).",
+  "youtube": "https://www.youtube.com/watch?v=3u1Vl2EPfAM&t=1724s"
+ },
+ {
+  "id": "v02-silambam-boys-courtyard",
+  "video": "V02",
+  "t": 643.0,
+  "kind": "still",
+  "what": "Five boys in black practise with nunchaku (two short sticks joined by a chain) in the courtyard while others sit and watch",
+  "who": "about 5 boys plus a seated group",
+  "plate": "Martial-arts practice in the courtyard · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "முற்றத்தில் தற்காப்புக் கலைப் பயிற்சி · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Five boys in black practise with short chained sticks in the courtyard while other children sit and watch",
+  "altTa": "கருப்பு உடையில் ஐந்து மாணவர்கள் முற்றத்தில் சங்கிலியால் இணைந்த குறுங்கம்புகளுடன் பயிற்சி செய்கின்றனர்; மற்ற குழந்தைகள் அமர்ந்து பார்க்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 45,
+   "y": 60
+  },
+  "files": [
+   "v02-silambam-boys-courtyard-1600.webp",
+   "v02-silambam-boys-courtyard-1280.webp",
+   "v02-silambam-boys-courtyard-720.webp",
+   "v02-silambam-boys-courtyard-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-5",
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "Best wide Stop 5 still: the ground and practice, with no banner.",
+  "notes": "Extraction check 5 Nov: the boys hold nunchaku, not Silambam staffs, so plate and alt no longer say Silambam. Keep the word 'Silambam' off any copy beside this picture.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=643s"
+ },
+ {
+  "id": "v02-silambam-girl-white",
+  "video": "V02",
+  "t": 593.8,
+  "kind": "still",
+  "what": "A girl in white holds a Silambam stance with a stick",
+  "who": "1 girl, full figure, looking into the lens",
+  "plate": "Silambam stance · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "சிலம்ப நிலை · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A girl in white holds a low Silambam stance with a stick in the courtyard",
+  "altTa": "வெள்ளை உடையில் ஒரு மாணவி முற்றத்தில் கம்புடன் தாழ்ந்த சிலம்ப நிலையில் நிற்கிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 420,
+   "y": 240,
+   "w": 1500,
+   "h": 840
+  },
+  "blur": [],
+  "focal": {
+   "x": 40,
+   "y": 50
+  },
+  "files": [
+   "v02-silambam-girl-white-1280.webp",
+   "v02-silambam-girl-white-720.webp",
+   "v02-silambam-girl-white-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-5",
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "Girl pair for Silambam.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=593s"
+ },
+ {
+  "id": "v02-volleyball-girls-drone",
+  "video": "V02",
+  "t": 733.5,
+  "kind": "still",
+  "what": "Girls in uniform play volleyball in the front ground while a woman teacher watches; the gate road is behind",
+  "who": "about 12 girls, 1 woman",
+  "plate": "Girls play volleyball on the front ground · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "முன் மைதானத்தில் மாணவிகள் கைப்பந்து விளையாடுகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "From above, girls in uniform play volleyball on the front ground while a woman teacher watches",
+  "altTa": "மேலிருந்து: சீருடையில் மாணவிகள் முன் மைதானத்தில் கைப்பந்து விளையாடுகின்றனர்; ஓர் ஆசிரியை பார்க்கிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 65
+  },
+  "files": [
+   "v02-volleyball-girls-drone-1600.webp",
+   "v02-volleyball-girls-drone-1280.webp",
+   "v02-volleyball-girls-drone-720.webp",
+   "v02-volleyball-girls-drone-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-5",
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "Girl pair for volleyball.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=733s"
+ },
+ {
+  "id": "v07-hall-anthem-backs",
+  "video": "V07",
+  "t": 482.0,
+  "kind": "still",
+  "what": "The hall during the Tamil Thai Vazhthu, seen from behind the audience: families stand facing the stage, where three guests stand",
+  "who": "about 40 adults and some children, from behind; 3 men on stage, small",
+  "plate": "Families stand in the hall at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழா அரங்கில் குடும்பத்தினர் எழுந்து நிற்கின்றனர் · 2025–26",
+  "alt": "Seen from behind, families stand facing a lit stage in a hired hall; guests stand on the stage",
+  "altTa": "பின்புறத்திலிருந்து: வாடகை அரங்கில் குடும்பத்தினர் ஒளியூட்டப்பட்ட மேடையை நோக்கி நிற்கின்றனர்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 640,
+   "y": 340,
+   "w": 1280,
+   "h": 740
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 45
+  },
+  "files": [
+   "v07-hall-anthem-backs-1280.webp",
+   "v07-hall-anthem-backs-720.webp",
+   "v07-hall-anthem-backs-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-6",
+   "events",
+   "about",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'Standing for the Tamil Thai Vazhthu · Annual Day · 31 January 2026'. The audience is families, not 'the whole school': the words must not claim that. Crop checked by eye on frames 469, 472, 474.5, 477.5 and 482.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=6rU2wcdPy5Y&t=482s"
+ },
+ {
+  "id": "v06-gate-open-to-the-ground",
+  "video": "V06",
+  "t": 79.4,
+  "kind": "still",
+  "what": "The open school gate between two concrete posts, the empty ground, the stage and the building beyond.",
+  "who": "nobody close; tiny figures at the stage",
+  "plate": "The school gate, open to the ground · Sports Meet · 12 January 2019",
+  "plateTa": "மைதானத்தை நோக்கித் திறந்த பள்ளி வாயில் · விளையாட்டு விழா · 12 ஜனவரி 2019",
+  "alt": "The open school gate between two concrete posts, with the empty ground and the building beyond",
+  "altTa": "இரண்டு கான்கிரீட் தூண்களுக்கு இடையே திறந்த பள்ளி வாயில்; அப்பால் ஆளில்லாத மைதானமும் கட்டடமும்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 60
+  },
+  "files": [
+   "v06-gate-open-to-the-ground-1600.webp",
+   "v06-gate-open-to-the-ground-1280.webp",
+   "v06-gate-open-to-the-ground-720.webp",
+   "v06-gate-open-to-the-ground-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-7",
+   "contact",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Real gate; the plate must say Sports Meet morning 2019, not home time.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=79s"
+ },
+ {
+  "id": "v02-assembly-topdown",
+  "video": "V02",
+  "t": 85.0,
+  "kind": "still",
+  "what": "Morning assembly from straight above: the boys' block and the girls' block in front of the entrance",
+  "who": "more than 200 children, too small to recognise",
+  "plate": "Morning assembly, seen from straight above · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "நேர் மேலிருந்து காணும் காலைக் கூட்டம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Seen from straight above, the boys' rows and the girls' rows stand in front of the school entrance",
+  "altTa": "நேர் மேலிருந்து: பள்ளி நுழைவாயில் முன் மாணவர்களின் வரிசைகளும் மாணவிகளின் வரிசைகளும்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 420,
+   "y": 236,
+   "w": 1500,
+   "h": 844
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v02-assembly-topdown-1280.webp",
+   "v02-assembly-topdown-720.webp",
+   "v02-assembly-topdown-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-closing",
+   "about"
+  ],
+  "reviewOnly": false,
+  "reason": "Abstract pattern; very safe.",
+  "notes": "Crop moved down from y=120 to y=236 so the roof-edge strip of the old front sign is cut off (checked in the test render).",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=85s"
+ },
+ {
+  "id": "v02-assembly-drone-oblique",
+  "video": "V02",
+  "t": 66.0,
+  "kind": "still",
+  "what": "Morning assembly from the air: rows of girls and rows of boys beside the building",
+  "who": "more than 200 children; women teachers at the side",
+  "plate": "Morning assembly from the air · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "வானிலிருந்து காலைக் கூட்டம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "From the air, rows of girls and rows of boys stand beside the school building for morning assembly",
+  "altTa": "வானிலிருந்து: காலைக் கூட்டத்துக்காகப் பள்ளிக் கட்டடம் அருகே மாணவிகளும் மாணவர்களும் வரிசையாக நிற்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-assembly-drone-oblique-1600.webp",
+   "v02-assembly-drone-oblique-1280.webp",
+   "v02-assembly-drone-oblique-720.webp",
+   "v02-assembly-drone-oblique-1280.jpg"
+  ],
+  "allowedPages": [
+   "about",
+   "events",
+   "glance"
+  ],
+  "reviewOnly": false,
+  "reason": "The whole school together, but it is the outdoor morning assembly, NOT the hall or Annual Day. Label it 'Morning assembly'.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=66s"
+ },
+ {
+  "id": "v02-assembly-girls-boys-close",
+  "video": "V02",
+  "t": 80.6,
+  "kind": "still",
+  "what": "Morning assembly close up: girls in purple and boys in caps sing, a bus behind",
+  "who": "about 50 girls and 25 boys; women teachers behind",
+  "plate": "Morning assembly · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "காலைக் கூட்டம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Girls in purple and boys in caps stand in rows at morning assembly",
+  "altTa": "காலைக் கூட்டத்தில் ஊதா உடையில் மாணவிகளும் தொப்பி அணிந்த மாணவர்களும் வரிசையாக",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 420,
+   "y": 0,
+   "w": 1500,
+   "h": 844
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-assembly-girls-boys-close-1280.webp",
+   "v02-assembly-girls-boys-close-720.webp",
+   "v02-assembly-girls-boys-close-1280.jpg"
+  ],
+  "allowedPages": [
+   "about"
+  ],
+  "reviewOnly": false,
+  "reason": "Girls and boys in one frame, with the current name on the bus.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=80s"
+ },
+ {
+  "id": "v06-campus-building-and-ground",
+  "video": "V06",
+  "t": 88.0,
+  "kind": "still",
+  "what": "Wide view of the school building with a decorated stage in front and the dirt running track in the foreground, under a clear sky.",
+  "who": "a few small figures, none identifiable",
+  "plate": "The building and the ground on Sports Meet day · 12 January 2019",
+  "plateTa": "விளையாட்டு விழா நாளில் கட்டடமும் மைதானமும் · 12 ஜனவரி 2019",
+  "alt": "The long white school building with a decorated stage in front and the running track in the foreground",
+  "altTa": "நீண்ட வெள்ளைப் பள்ளிக் கட்டடம், முன்னே அலங்கார மேடை, முன்புறம் ஓடுதளம்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v06-campus-building-and-ground-1600.webp",
+   "v06-campus-building-and-ground-1280.webp",
+   "v06-campus-building-and-ground-720.webp",
+   "v06-campus-building-and-ground-1280.jpg"
+  ],
+  "allowedPages": [
+   "about",
+   "our-years",
+   "glance"
+  ],
+  "reviewOnly": false,
+  "reason": "Best wide campus view in V06/V10. Shows the 2019 building: the plate must carry the date (buildings may have changed).",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=88s"
+ },
+ {
+  "id": "v02-drone-gate-road",
+  "video": "V02",
+  "t": 39.5,
+  "kind": "still",
+  "what": "From the air: the gate opening in the front compound wall, cones, a man in white and a woman in black at the gate, vans queued on the road",
+  "who": "adults and children too small to recognise",
+  "plate": "The gate in the front wall, from the air · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "வானிலிருந்து முன்சுவரில் உள்ள வாயில் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "From the air, the opening in the front compound wall, with cones, vans on the road and trees around",
+  "altTa": "வானிலிருந்து: முன் சுற்றுச்சுவரின் வாயில், கூம்புகள், சாலையில் வேன்கள், சுற்றிலும் மரங்கள்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 712,
+    "y": 552,
+    "w": 68,
+    "h": 32,
+    "soft": true
+   },
+   {
+    "x": 664,
+    "y": 428,
+    "w": 52,
+    "h": 28,
+    "soft": true
+   },
+   {
+    "x": 752,
+    "y": 308,
+    "w": 56,
+    "h": 22,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 40,
+   "y": 70
+  },
+  "files": [
+   "v02-drone-gate-road-1600.webp",
+   "v02-drone-gate-road-1280.webp",
+   "v02-drone-gate-road-720.webp",
+   "v02-drone-gate-road-1280.jpg"
+  ],
+  "allowedPages": [
+   "contact"
+  ],
+  "reviewOnly": false,
+  "reason": "The only V02 view of the gate itself (an opening, no gate leaves). The time of day cannot be told, so it suits either end of the day.",
+  "notes": "Extraction check 5 Nov: van and bus number plates blurred (rule 5).",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=39s"
+ },
+ {
+  "id": "v02-kg-teacher-picture-book",
+  "video": "V02",
+  "t": 129.9,
+  "kind": "still",
+  "what": "In the LKG room a teacher holds up a picture card for small children",
+  "who": "1 teacher (face covered), about 8 small children from behind",
+  "plate": "A KG lesson with picture cards · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "படஅட்டைகளுடன் மழலையர் பாடம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "In a KG room, a teacher holds up a picture card for small children seated at low tables",
+  "altTa": "மழலையர் வகுப்பறையில் ஆசிரியை சிறு குழந்தைகளுக்குப் படஅட்டையைக் காட்டுகிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 640,
+    "y": 215,
+    "w": 180,
+    "h": 100,
+    "soft": true
+   },
+   {
+    "x": 1488,
+    "y": 232,
+    "w": 200,
+    "h": 52,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v02-kg-teacher-picture-book-1600.webp",
+   "v02-kg-teacher-picture-book-1280.webp",
+   "v02-kg-teacher-picture-book-720.webp",
+   "v02-kg-teacher-picture-book-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "admissions",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Best KG still. The board dates the filming to Friday 16 Dec 2022.",
+  "notes": "Extraction check 5 Nov: a child's name written on the board under 'Absent' blurred (rule 5).",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=129s"
+ },
+ {
+  "id": "v02-kg-room-wide",
+  "video": "V02",
+  "t": 116.0,
+  "kind": "still",
+  "what": "A KG classroom: small boys and girls at low tables with learning materials; one girl stands",
+  "who": "about 15 small children; no adult in the frame",
+  "plate": "A KG classroom · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மழலையர் வகுப்பறை · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Small boys and girls in white sit at low tables with learning materials in a bright classroom",
+  "altTa": "பிரகாசமான வகுப்பறையில் வெள்ளை உடையில் சிறு குழந்தைகள் தாழ்ந்த மேசைகளில் கற்றல் பொருள்களுடன் அமர்ந்துள்ளனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v02-kg-room-wide-1600.webp",
+   "v02-kg-room-wide-1280.webp",
+   "v02-kg-room-wide-720.webp",
+   "v02-kg-room-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "admissions"
+  ],
+  "reviewOnly": false,
+  "reason": "Wide, honest view of a KG room.",
+  "notes": "Extraction check 5 Nov: no teacher is in this frame; alt corrected.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=116s"
+ },
+ {
+  "id": "v02-kg-word-tiles-hands",
+  "video": "V02",
+  "t": 120.0,
+  "kind": "still",
+  "what": "A child's hand builds words (dog, man, ten) with letter tiles",
+  "who": "hands only",
+  "plate": "Building words with letter tiles · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "எழுத்து அட்டைகளால் சொற்களை அமைத்தல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A child's hand builds short English words with letter tiles",
+  "altTa": "ஒரு குழந்தையின் கை எழுத்து அட்டைகளால் சிறு ஆங்கிலச் சொற்களை அமைக்கிறது",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-kg-word-tiles-hands-1600.webp",
+   "v02-kg-word-tiles-hands-1280.webp",
+   "v02-kg-word-tiles-hands-720.webp",
+   "v02-kg-word-tiles-hands-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "academics"
+  ],
+  "reviewOnly": false,
+  "reason": "Hands only; ideal.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=120s"
+ },
+ {
+  "id": "v02-kg-girl-writing",
+  "video": "V02",
+  "t": 137.0,
+  "kind": "still",
+  "what": "A small girl writes letters in a lined notebook",
+  "who": "1 girl, head bowed",
+  "plate": "Writing letters · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "எழுத்துகள் எழுதுதல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A small girl writes letters in a lined notebook",
+  "altTa": "ஒரு சிறுமி கோடிட்ட நோட்டில் எழுத்துகள் எழுதுகிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-kg-girl-writing-1600.webp",
+   "v02-kg-girl-writing-1280.webp",
+   "v02-kg-girl-writing-720.webp",
+   "v02-kg-girl-writing-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=137s"
+ },
+ {
+  "id": "v06-kg-graduation-row",
+  "video": "V06",
+  "t": 2574.0,
+  "kind": "still",
+  "what": "A row of KG children in black graduation gowns, yellow stoles and caps, holding rolled certificates; one boy speaks at a microphone.",
+  "who": "about 11 small children (boys and girls), faces visible, none filling the frame",
+  "plate": "KG graduation · Sports Meet · 12 January 2019",
+  "plateTa": "மழலையர் பட்டமளிப்பு · விளையாட்டு விழா · 12 ஜனவரி 2019",
+  "alt": "A row of KG children in black graduation gowns and caps holding rolled certificates",
+  "altTa": "கருப்பு அங்கியும் தொப்பியும் அணிந்த மழலையர் சுருட்டிய சான்றிதழ்களுடன் வரிசையாக",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 345,
+   "y": 240,
+   "w": 1575,
+   "h": 760
+  },
+  "blur": [
+   {
+    "x": 855,
+    "y": 535,
+    "w": 60,
+    "h": 45,
+    "soft": true
+   },
+   {
+    "x": 1365,
+    "y": 640,
+    "w": 45,
+    "h": 35,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-kg-graduation-row-1280.webp",
+   "v06-kg-graduation-row-720.webp",
+   "v06-kg-graduation-row-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "our-years",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "The KG graduation without a legible ordinal. Never on home together with V09 (and never claim these are today's older pupils). Plate: 'KG Graduation · 12 January 2019'.",
+  "notes": "Adversarial check 5 Nov: the banner shows 'Annual Sports Meet' and, at the right edge, only the fragments '...h' and '...hool' of a school name; no full name and no ordinal can be read.",
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=2574s"
+ },
+ {
+  "id": "v02-teacher-board-roll",
+  "video": "V02",
+  "t": 197.0,
+  "kind": "still",
+  "what": "A woman teacher writes on the board, seen from behind",
+  "who": "1 teacher from behind",
+  "plate": "A lesson · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "ஒரு பாடவேளை · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A woman teacher writes on the board, seen from behind",
+  "altTa": "பின்புறத்திலிருந்து: ஆசிரியை கரும்பலகையில் எழுதுகிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-teacher-board-roll-1600.webp",
+   "v02-teacher-board-roll-1280.webp",
+   "v02-teacher-board-roll-720.webp",
+   "v02-teacher-board-roll-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "faculty",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "An unnamed teacher from behind: plate 'A lesson · 2022-23'.",
+  "notes": "Adversarial check 5 Nov: Hindi letters are on the board/page (Dec 2022). Never state from this picture which languages are taught today: ask the school (data-supply).",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=197s"
+ },
+ {
+  "id": "v02-class-boys-writing",
+  "video": "V02",
+  "t": 206.0,
+  "kind": "still",
+  "what": "Two boys write in notebooks at a pink desk, other boys behind",
+  "who": "about 10 boys; 2 faces medium-close",
+  "plate": "Writing in class · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "வகுப்பில் எழுதுதல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Two boys write in notebooks at a desk, other boys behind",
+  "altTa": "இரண்டு மாணவர்கள் மேசையில் நோட்டுகளில் எழுதுகின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 540,
+    "y": 40,
+    "w": 420,
+    "h": 85,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 55
+  },
+  "files": [
+   "v02-class-boys-writing-1600.webp",
+   "v02-class-boys-writing-1280.webp",
+   "v02-class-boys-writing-720.webp",
+   "v02-class-boys-writing-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=206s"
+ },
+ {
+  "id": "v02-class-boys-desks-wide",
+  "video": "V02",
+  "t": 482.0,
+  "kind": "still",
+  "what": "Older boys at blue desks look to the front; a woman teacher at the board",
+  "who": "about 12 boys, 1 teacher (face covered)",
+  "plate": "An older class · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மேல் வகுப்பு · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Older boys at blue desks look to the front while a woman teacher stands at the board",
+  "altTa": "நீல மேசைகளில் மூத்த மாணவர்கள் முன்னோக்கிப் பார்க்கின்றனர்; ஆசிரியை கரும்பலகை அருகே",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 1440,
+    "y": 270,
+    "w": 200,
+    "h": 180,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-class-boys-desks-wide-1600.webp",
+   "v02-class-boys-desks-wide-1280.webp",
+   "v02-class-boys-desks-wide-720.webp",
+   "v02-class-boys-desks-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "academics"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=482s"
+ },
+ {
+  "id": "v02-exam-boys-writing",
+  "video": "V02",
+  "t": 524.0,
+  "kind": "still",
+  "what": "Boys write a test at blue desks set apart",
+  "who": "about 12 boys",
+  "plate": "A written test · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "எழுத்துத் தேர்வு · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys write a test at blue desks set apart",
+  "altTa": "இடைவெளி விட்ட நீல மேசைகளில் மாணவர்கள் தேர்வு எழுதுகின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [
+   {
+    "x": 540,
+    "y": 70,
+    "w": 260,
+    "h": 210,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-exam-boys-writing-1600.webp",
+   "v02-exam-boys-writing-1280.webp",
+   "v02-exam-boys-writing-720.webp",
+   "v02-exam-boys-writing-1280.jpg"
+  ],
+  "allowedPages": [
+   "curriculum",
+   "academics"
+  ],
+  "reviewOnly": false,
+  "reason": "Seat numbers on the 'Periodic Test' board nearby (5A, 6A, 7A) suggest classes 5-7. Never write 'board exam pattern' (2023 claim).",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=524s"
+ },
+ {
+  "id": "v02-hand-writing-pencil",
+  "video": "V02",
+  "t": 209.0,
+  "kind": "still",
+  "what": "A child's hand writes with a pencil",
+  "who": "hand only",
+  "plate": "Writing with a pencil · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "பென்சிலால் எழுதுதல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A child's hand writes with a pencil",
+  "altTa": "ஒரு குழந்தையின் கை பென்சிலால் எழுதுகிறது",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-hand-writing-pencil-1600.webp",
+   "v02-hand-writing-pencil-1280.webp",
+   "v02-hand-writing-pencil-720.webp",
+   "v02-hand-writing-pencil-1280.jpg"
+  ],
+  "allowedPages": [
+   "academics",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": "Adversarial check 5 Nov: Hindi letters are on the board/page (Dec 2022). Never state from this picture which languages are taught today: ask the school (data-supply).",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=209s"
+ },
+ {
+  "id": "v02-library-girls-table",
+  "video": "V02",
+  "t": 276.0,
+  "kind": "still",
+  "what": "Girls read at a library table in front of full shelves",
+  "who": "about 4 girls, 1 from behind",
+  "plate": "Reading in the library · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "நூலகத்தில் வாசிப்பு · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Girls read at a library table in front of full shelves",
+  "altTa": "நிறைந்த அலமாரிகள் முன் நூலக மேசையில் மாணவிகள் வாசிக்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-library-girls-table-1600.webp",
+   "v02-library-girls-table-1280.webp",
+   "v02-library-girls-table-720.webp",
+   "v02-library-girls-table-1280.jpg"
+  ],
+  "allowedPages": [
+   "academics",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=276s"
+ },
+ {
+  "id": "v02-library-boys-table",
+  "video": "V02",
+  "t": 300.0,
+  "kind": "still",
+  "what": "Boys read at a long library table",
+  "who": "about 12 boys",
+  "plate": "Reading in the library · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "நூலகத்தில் வாசிப்பு · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys read at a long library table",
+  "altTa": "நீண்ட நூலக மேசையில் மாணவர்கள் வாசிக்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-library-boys-table-1600.webp",
+   "v02-library-boys-table-1280.webp",
+   "v02-library-boys-table-720.webp",
+   "v02-library-boys-table-1280.jpg"
+  ],
+  "allowedPages": [
+   "academics",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "Boy pair for the library.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=300s"
+ },
+ {
+  "id": "v02-girl-microscope",
+  "video": "V02",
+  "t": 488.0,
+  "kind": "still",
+  "what": "A girl looks through a microscope",
+  "who": "1 girl, face medium-close",
+  "plate": "Looking through a microscope · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "நுண்ணோக்கி வழியே பார்த்தல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A girl looks through a microscope",
+  "altTa": "ஒரு மாணவி நுண்ணோக்கி வழியே பார்க்கிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-girl-microscope-1600.webp",
+   "v02-girl-microscope-1280.webp",
+   "v02-girl-microscope-720.webp",
+   "v02-girl-microscope-1280.jpg"
+  ],
+  "allowedPages": [
+   "academics"
+  ],
+  "reviewOnly": false,
+  "reason": "Never write 'fully equipped lab' (2023 claim). Class level not shown.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=488s"
+ },
+ {
+  "id": "v02-girls-flasks-board",
+  "video": "V02",
+  "t": 494.0,
+  "kind": "still",
+  "what": "Three girls work with flasks at a desk; 'Science is the mother of technology' is written on the board",
+  "who": "3 girls; the third is cut off at the right edge, face out of frame",
+  "plate": "A science lesson with flasks · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "குடுவைகளுடன் அறிவியல் பாடம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Three girls work with glass flasks at a desk",
+  "altTa": "மூன்று மாணவிகள் மேசையில் கண்ணாடிக் குடுவைகளுடன் வேலை செய்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-girls-flasks-board-1600.webp",
+   "v02-girls-flasks-board-1280.webp",
+   "v02-girls-flasks-board-720.webp",
+   "v02-girls-flasks-board-1280.jpg"
+  ],
+  "allowedPages": [
+   "academics"
+  ],
+  "reviewOnly": false,
+  "reason": "This is not the National Science Fair (rule 8).",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=494s"
+ },
+ {
+  "id": "v02-computer-boys",
+  "video": "V02",
+  "t": 508.0,
+  "kind": "still",
+  "what": "Boys type at computers in a computer room",
+  "who": "4 boys",
+  "plate": "At the computers · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "கணினிகளில் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys type at computers in a computer room",
+  "altTa": "கணினி அறையில் மாணவர்கள் தட்டச்சு செய்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-computer-boys-1600.webp",
+   "v02-computer-boys-1280.webp",
+   "v02-computer-boys-720.webp",
+   "v02-computer-boys-1280.jpg"
+  ],
+  "allowedPages": [
+   "academics"
+  ],
+  "reviewOnly": false,
+  "reason": "The computer room is a 2023 claim: ask the school.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=508s"
+ },
+ {
+  "id": "v03-girl-explains-project",
+  "video": "V03",
+  "t": 10.0,
+  "kind": "still",
+  "what": "A girl points at her science project board while explaining it",
+  "who": "1 girl, side view, face medium (not filling the frame)",
+  "plate": "A student presents her science project · 2023 · filmed when the school followed CBSE",
+  "plateTa": "ஒரு மாணவி தன் அறிவியல் திட்டத்தை விளக்குகிறார் · 2023 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A girl points at her project board while explaining it",
+  "altTa": "ஒரு மாணவி தன் திட்டப் பலகையைச் சுட்டிக்காட்டி விளக்குகிறார்",
+  "when": "2023",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 720
+  },
+  "blur": [
+   {
+    "x": 455,
+    "y": 30,
+    "w": 150,
+    "h": 55,
+    "soft": true
+   },
+   {
+    "x": 240,
+    "y": 425,
+    "w": 60,
+    "h": 110,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v03-girl-explains-project-1280.webp",
+   "v03-girl-explains-project-720.webp",
+   "v03-girl-explains-project-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-4",
+   "academics",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'A science project, explained by the student who made it · 2022-23 · filmed when the school followed CBSE'. Never caption it National Science Fair. The source is 720p, so show it at 1280 px wide or less.",
+  "notes": "Never call this the National Science Fair and never link it to that block (rule 8). 720p source: no 1600 file.",
+  "youtube": "https://www.youtube.com/watch?v=fu6XE-TJ0bA&t=10s"
+ },
+ {
+  "id": "v02-arabic-teacher-board",
+  "video": "V02",
+  "t": 256.5,
+  "kind": "still",
+  "what": "A teacher at a board written in Arabic",
+  "who": "1 male teacher (face visible, unnamed)",
+  "plate": "An Arabic lesson · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "அரபி மொழிப் பாடம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A teacher stands at a board written in Arabic",
+  "altTa": "அரபியில் எழுதிய கரும்பலகை அருகே ஓர் ஆசிரியர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-arabic-teacher-board-1600.webp",
+   "v02-arabic-teacher-board-1280.webp",
+   "v02-arabic-teacher-board-720.webp",
+   "v02-arabic-teacher-board-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'An Arabic lesson · 2022-23'. Do not translate or quote the board.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=256s"
+ },
+ {
+  "id": "v02-quran-boys-seated-close",
+  "video": "V02",
+  "t": 342.0,
+  "kind": "still",
+  "what": "Boys sit on the floor and read the Qur'an aloud",
+  "who": "about 12 boys; one face medium-close",
+  "plate": "Boys read the Qur'an · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மாணவர்கள் குர்ஆன் ஓதுகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys sit on the floor and read aloud from their books",
+  "altTa": "மாணவர்கள் தரையில் அமர்ந்து புத்தகங்களிலிருந்து உரக்க ஓதுகின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-quran-boys-seated-close-1600.webp",
+   "v02-quran-boys-seated-close-1280.webp",
+   "v02-quran-boys-seated-close-720.webp",
+   "v02-quran-boys-seated-close-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=342s"
+ },
+ {
+  "id": "v02-quran-girls-teacher-reading",
+  "video": "V02",
+  "t": 406.0,
+  "kind": "still",
+  "what": "A woman teacher reads from a book in front of rows of seated girls",
+  "who": "about 40 girls from behind, 2 women",
+  "plate": "A teacher reads with the girls · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "ஆசிரியை மாணவிகளுடன் ஓதுகிறார் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A woman teacher reads from a book in front of rows of seated girls",
+  "altTa": "வரிசையாக அமர்ந்த மாணவிகள் முன் ஆசிரியை புத்தகத்திலிருந்து ஓதுகிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-quran-girls-teacher-reading-1600.webp",
+   "v02-quran-girls-teacher-reading-1280.webp",
+   "v02-quran-girls-teacher-reading-720.webp",
+   "v02-quran-girls-teacher-reading-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=406s"
+ },
+ {
+  "id": "v02-boys-prayer-standing",
+  "video": "V02",
+  "t": 392.0,
+  "kind": "still",
+  "what": "Boys and men stand in rows for prayer",
+  "who": "about 40 boys, several men",
+  "plate": "Prayer, boys · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "தொழுகை, மாணவர்கள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys and men stand in rows for prayer with heads bowed, seen from the front corner of the hall",
+  "altTa": "மாணவர்களும் பெரியவர்களும் தலை குனிந்து தொழுகைக்காக வரிசையாக நிற்கின்றனர்; அரங்கின் முன் மூலையிலிருந்து",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-boys-prayer-standing-1600.webp",
+   "v02-boys-prayer-standing-1280.webp",
+   "v02-boys-prayer-standing-720.webp",
+   "v02-boys-prayer-standing-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Prayer: Islamic Education only, wide (rule 10).",
+  "notes": "Rule 10: wide prayer shot, Islamic Education only, never home. Extraction check 5 Nov: seen from the front corner, not from behind; faces are visible but none fills the frame.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=392s"
+ },
+ {
+  "id": "v02-girls-prayer-rows",
+  "video": "V02",
+  "t": 442.0,
+  "kind": "still",
+  "what": "Girls sit and gather in rows in the hall before prayer; some still walking in",
+  "who": "about 50 girls; one face in the foreground, small",
+  "plate": "Girls gather in rows for prayer · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "தொழுகைக்காக வரிசையில் மாணவிகள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Girls in white sit and stand in rows in the hall at prayer time",
+  "altTa": "தொழுகை நேரத்தில் அரங்கில் வெள்ளை உடையில் மாணவிகள் வரிசையாக",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-girls-prayer-rows-1600.webp",
+   "v02-girls-prayer-rows-1280.webp",
+   "v02-girls-prayer-rows-720.webp",
+   "v02-girls-prayer-rows-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Prayer: Islamic Education only.",
+  "notes": "Rule 10: wide, Islamic Education only, never home. One girl near the bottom-right edge is larger; the page should not crop tighter than this. Adversarial check 5 Nov: plate said 'Prayer, girls' but nobody is praying in this frame: girls sit and gather in rows. Plate changed.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=442s"
+ },
+ {
+  "id": "v02-ablution-boy-teacher",
+  "video": "V02",
+  "t": 320.0,
+  "kind": "still",
+  "what": "A teacher shows a boy how to wash for prayer at the taps",
+  "who": "1 boy, 1 man; full figures, no face fills the frame",
+  "plate": "Learning to wash for prayer · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "தொழுகைக்கு உளூ செய்யக் கற்றல் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A teacher shows a boy how to wash for prayer at the taps",
+  "altTa": "குழாய்களருகே ஒரு சிறுவனுக்கு உளூ செய்யும் முறையை ஆசிரியர் காட்டுகிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-ablution-boy-teacher-1600.webp",
+   "v02-ablution-boy-teacher-1280.webp",
+   "v02-ablution-boy-teacher-720.webp",
+   "v02-ablution-boy-teacher-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Rule 10: Islamic Education only, never on home.",
+  "notes": "Rule 10: full figures, no face fills the frame; Islamic Education only, never home.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=320s"
+ },
+ {
+  "id": "v07-qirat-boys",
+  "video": "V07",
+  "t": 76.0,
+  "kind": "still",
+  "what": "Two boys in keffiyehs seated on stage; the right one recites into a hand microphone",
+  "who": "2 boys, faces medium-large; an adult torso behind (head out of frame)",
+  "plate": "Qirat at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் கிராஅத் · 2025–26",
+  "alt": "Two boys in keffiyehs sit on a stage; one recites into a hand microphone",
+  "altTa": "மேடையில் இரண்டு மாணவர்கள்; ஒருவர் கை ஒலிவாங்கியில் ஓதுகிறார்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 40,
+   "w": 1700,
+   "h": 1040
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v07-qirat-boys-1600.webp",
+   "v07-qirat-boys-1280.webp",
+   "v07-qirat-boys-720.webp",
+   "v07-qirat-boys-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'Qur'an recitation at Annual Day · 31 January 2026'. This is not a class: do not use it for home stop 3.",
+  "notes": "Picture only. The recitation audio is the separate review-only item v07-qirat-audio.",
+  "youtube": "https://www.youtube.com/watch?v=6rU2wcdPy5Y&t=76s"
+ },
+ {
+  "id": "v08-ukg-hadith",
+  "video": "V08",
+  "t": 9.0,
+  "kind": "still",
+  "what": "A UKG boy in a white cap recites in his classroom",
+  "who": "1 small boy; his face fills much of the crop, as in the source shot",
+  "plate": "A UKG pupil recites a hadith · 2025–26",
+  "plateTa": "ஒரு UKG மாணவன் ஹதீஸ் ஓதுகிறான் · 2025–26",
+  "alt": "A small boy in a white cap recites in his classroom",
+  "altTa": "வெள்ளைத் தொப்பி அணிந்த ஒரு சிறுவன் வகுப்பறையில் ஓதுகிறான்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 145,
+   "w": 478,
+   "h": 365
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 45
+  },
+  "files": [
+   "v08-ukg-hadith-1280.webp",
+   "v08-ukg-hadith-720.webp",
+   "v08-ukg-hadith-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'A UKG pupil recites a hadith · May 2026'. The crop removes the logo bug (y<140) and the caption (y>515).",
+  "notes": "Rule 10: never on home; on Islamic Education show it under 320 CSS px. Source is 478 wide: all files are native width.",
+  "youtube": "https://www.youtube.com/watch?v=qrdBVwhbYG4&t=9s"
+ },
+ {
+  "id": "v09-boys-sing-line",
+  "video": "V09",
+  "t": 70.0,
+  "kind": "still",
+  "what": "About fifteen boys in turbans and waistcoats sing with hand actions on a lit stage",
+  "who": "about 15 boys (Grade 6–7), faces visible, none filling the frame",
+  "plate": "Arabic song, Grade 6–7 boys · Annual Day · 2025–26",
+  "plateTa": "அரபுப் பாடல், 6–7ஆம் வகுப்பு மாணவர்கள் · ஆண்டு விழா · 2025–26",
+  "alt": "Boys in turbans and waistcoats sing together with hand actions on a stage",
+  "altTa": "தலைப்பாகையும் மேல்சட்டையும் அணிந்த மாணவர்கள் மேடையில் கை அசைவுகளுடன் சேர்ந்து பாடுகின்றனர்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 120,
+   "w": 1920,
+   "h": 960
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 45
+  },
+  "files": [
+   "v09-boys-sing-line-1600.webp",
+   "v09-boys-sing-line-1280.webp",
+   "v09-boys-sing-line-720.webp",
+   "v09-boys-sing-line-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education",
+   "activities",
+   "events",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'An Arabic song · Annual Day · 31 January 2026'.",
+  "notes": "Never on the home walk (V06 is on the walk; rule 8). Extraction check 5 Nov: moved from 249 s to 70 s: the old frame showed a poster reading \"Our students achievement in ...\" that needed a large blur; 70 s shows the whole group with no posters or text.",
+  "youtube": "https://www.youtube.com/watch?v=g0S0PbHZ2FY&t=70s"
+ },
+ {
+  "id": "v10-arabic-day-whole-school-seated",
+  "video": "V10",
+  "t": 22.0,
+  "kind": "still",
+  "what": "The whole school seated on mats outdoors under trees, watching World Arabic Day; girls in hijab on the left, boys in white caps on the right; a few women staff in black standing at the sides; parked vans and a motorbike behind a low fence.",
+  "who": "about 150 or more children, girls and boys; 4 adult women standing (two with ID cards); no face fills the frame",
+  "plate": "The school watches World Arabic Day · 3 December 2018",
+  "plateTa": "உலக அரபு மொழி தினத்தைப் பள்ளி பார்க்கிறது · 3 டிசம்பர் 2018",
+  "alt": "Children sit on mats outdoors under trees, girls on the left and boys on the right, watching the programme",
+  "altTa": "மரங்களின் கீழ் விரிப்புகளில் மாணவிகள் இடப்புறமும் மாணவர்கள் வலப்புறமும் அமர்ந்து நிகழ்ச்சியைப் பார்க்கின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 120,
+   "w": 1920,
+   "h": 960
+  },
+  "blur": [
+   {
+    "x": 1355,
+    "y": 470,
+    "w": 60,
+    "h": 50,
+    "soft": true
+   },
+   {
+    "x": 600,
+    "y": 480,
+    "w": 70,
+    "h": 35,
+    "soft": true
+   },
+   {
+    "x": 100,
+    "y": 455,
+    "w": 50,
+    "h": 50,
+    "soft": true
+   },
+   {
+    "x": 320,
+    "y": 535,
+    "w": 50,
+    "h": 40,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v10-arabic-day-whole-school-seated-1600.webp",
+   "v10-arabic-day-whole-school-seated-1280.webp",
+   "v10-arabic-day-whole-school-seated-720.webp",
+   "v10-arabic-day-whole-school-seated-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education",
+   "events",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Cutaway 17.5-29.4 s carries no logo, caption or name. Children identifiable but small and many. Same set-up also at 187.2-204.8 s and 315.5-327.8 s.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=3u1Vl2EPfAM&t=22s"
+ },
+ {
+  "id": "v10-boy-and-girl-at-two-microphones",
+  "video": "V10",
+  "t": 1828.0,
+  "kind": "still",
+  "what": "A small boy and a small girl stand side by side and speak together into two handheld microphones outdoors, children's posters on a line behind; a teacher's white sleeve at the right edge.",
+  "who": "1 small boy, 1 small girl, faces visible, not filling the frame",
+  "plate": "Two small children speak together · World Arabic Day · 3 December 2018",
+  "plateTa": "இரண்டு சிறு குழந்தைகள் சேர்ந்து பேசுகின்றனர் · உலக அரபு மொழி தினம் · 3 டிசம்பர் 2018",
+  "alt": "A small boy and a small girl speak together into two hand microphones outdoors",
+  "altTa": "ஒரு சிறுவனும் ஒரு சிறுமியும் வெளியில் இரண்டு ஒலிவாங்கிகளில் சேர்ந்து பேசுகின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 270,
+   "y": 0,
+   "w": 1400,
+   "h": 1080
+  },
+  "blur": [
+   {
+    "x": 1420,
+    "y": 265,
+    "w": 165,
+    "h": 80,
+    "soft": true
+   },
+   {
+    "x": 765,
+    "y": 705,
+    "w": 95,
+    "h": 65,
+    "soft": true
+   },
+   {
+    "x": 1030,
+    "y": 745,
+    "w": 100,
+    "h": 80,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v10-boy-and-girl-at-two-microphones-1280.webp",
+   "v10-boy-and-girl-at-two-microphones-720.webp",
+   "v10-boy-and-girl-at-two-microphones-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education",
+   "curriculum",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "The gentlest picture of young children speaking up together. Shot 1818.1-1877.6 s.",
+  "notes": "Do not state their class (catalogue: young children, class unknown).",
+  "youtube": "https://www.youtube.com/watch?v=3u1Vl2EPfAM&t=1828s"
+ },
+ {
+  "id": "v10-girl-shapes-poster",
+  "video": "V10",
+  "t": 1652.0,
+  "kind": "still",
+  "what": "A girl in hijab speaks into a microphone beside a shapes poster with Arabic names; a man holds the poster.",
+  "who": "1 girl (face visible); adult man's body",
+  "plate": "Shapes in Arabic · World Arabic Day · 3 December 2018",
+  "plateTa": "அரபியில் வடிவங்கள் · உலக அரபு மொழி தினம் · 3 டிசம்பர் 2018",
+  "alt": "A girl speaks into a microphone beside a poster of shapes with Arabic names",
+  "altTa": "அரபிப் பெயர்கள் கொண்ட வடிவச் சுவரொட்டி அருகே ஒரு மாணவி பேசுகிறார்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 270,
+   "y": 0,
+   "w": 1650,
+   "h": 1080
+  },
+  "blur": [
+   {
+    "x": 470,
+    "y": 700,
+    "w": 160,
+    "h": 130,
+    "soft": true
+   },
+   {
+    "x": 1235,
+    "y": 855,
+    "w": 180,
+    "h": 75,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v10-girl-shapes-poster-1600.webp",
+   "v10-girl-shapes-poster-1280.webp",
+   "v10-girl-shapes-poster-720.webp",
+   "v10-girl-shapes-poster-1280.jpg"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": false,
+  "reason": "Alternative to v10-girl-explains-her-poster (shot 1555.0-1690 s).",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=3u1Vl2EPfAM&t=1652s"
+ },
+ {
+  "id": "v04-silambam-girls",
+  "video": "V04",
+  "t": 148.0,
+  "kind": "still",
+  "what": "Two girls in hijab and white T-shirts perform Silambam with ribbon sticks on stage",
+  "who": "2 girls, full figure, faces small",
+  "plate": "Silambam at the Annual Day, girls · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "ஆண்டு விழாவில் சிலம்பம், மாணவிகள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Two girls in headscarves perform Silambam with ribbon sticks on a stage",
+  "altTa": "தலைமுக்காடு அணிந்த இரண்டு மாணவிகள் மேடையில் சிலம்பம் செய்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 780,
+   "y": 300,
+   "w": 1000,
+   "h": 780
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v04-silambam-girls-1280.webp",
+   "v04-silambam-girls-720.webp",
+   "v04-silambam-girls-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-6",
+   "activities",
+   "our-years",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'Silambam · Annual Day · 4 February 2023 · filmed when the school followed CBSE'. The crop removes the photographer at x 585-760.",
+  "notes": "Crop is 1000 wide: no 1280 or 1600 rendition beyond native width.",
+  "youtube": "https://www.youtube.com/watch?v=m3JZsS3npWE&t=148s"
+ },
+ {
+  "id": "v04-silambam-boys",
+  "video": "V04",
+  "t": 112.0,
+  "kind": "still",
+  "what": "Two boys in white T-shirts and black track pants perform Silambam with ribbon sticks",
+  "who": "2 boys; one at mid-frame with his face medium",
+  "plate": "Silambam at the Annual Day, boys · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "ஆண்டு விழாவில் சிலம்பம், மாணவர்கள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Two boys in white T-shirts perform Silambam with ribbon sticks on a stage",
+  "altTa": "வெள்ளை டி-சட்டை அணிந்த இரண்டு மாணவர்கள் மேடையில் சிலம்பம் செய்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 90,
+   "y": 50
+  },
+  "files": [
+   "v04-silambam-boys-1600.webp",
+   "v04-silambam-boys-1280.webp",
+   "v04-silambam-boys-720.webp",
+   "v04-silambam-boys-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-6",
+   "activities",
+   "our-years",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'Silambam · Annual Day · 4 February 2023 · filmed when the school followed CBSE'.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=m3JZsS3npWE&t=112s"
+ },
+ {
+  "id": "v02-silambam-girl-purple",
+  "video": "V02",
+  "t": 604.2,
+  "kind": "still",
+  "what": "A girl in school uniform swings a Silambam stick",
+  "who": "1 girl",
+  "plate": "Silambam practice · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "சிலம்பப் பயிற்சி · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A girl in school uniform swings a Silambam stick in the courtyard",
+  "altTa": "சீருடையில் ஒரு மாணவி முற்றத்தில் சிலம்பக் கம்பைச் சுழற்றுகிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 420,
+   "y": 240,
+   "w": 1500,
+   "h": 840
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-silambam-girl-purple-1280.webp",
+   "v02-silambam-girl-purple-720.webp",
+   "v02-silambam-girl-purple-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "A second girl's Silambam still.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=604s"
+ },
+ {
+  "id": "v02-karate-courtyard-wide",
+  "video": "V02",
+  "t": 540.0,
+  "kind": "still",
+  "what": "Boys in karate suits practise kicks in the courtyard",
+  "who": "about 5 boys",
+  "plate": "Karate practice in the courtyard · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "முற்றத்தில் கராத்தே பயிற்சி · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys in karate suits practise kicks in the courtyard",
+  "altTa": "கராத்தே உடையில் மாணவர்கள் முற்றத்தில் உதைப் பயிற்சி செய்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-karate-courtyard-wide-1600.webp",
+   "v02-karate-courtyard-wide-1280.webp",
+   "v02-karate-courtyard-wide-720.webp",
+   "v02-karate-courtyard-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "Boys only: V02 has no girls' karate.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=540s"
+ },
+ {
+  "id": "v05-karate-backs",
+  "video": "V05",
+  "t": 92.0,
+  "kind": "still",
+  "what": "A large group of boys in white karate gi with yellow, green, purple and blue belts, seen from behind, facing the stage screen",
+  "who": "about 25 boys, mostly backs",
+  "plate": "Karate at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் கராத்தே · 2025–26",
+  "alt": "A large group of boys in white karate suits with coloured belts, seen from behind, face a stage",
+  "altTa": "வண்ணப் பட்டை அணிந்த கராத்தே உடை மாணவர்கள் பெருங்குழுவாக, பின்புறத்திலிருந்து",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1720,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v05-karate-backs-1600.webp",
+   "v05-karate-backs-1280.webp",
+   "v05-karate-backs-720.webp",
+   "v05-karate-backs-1280.jpg"
+  ],
+  "allowedPages": [
+   "home",
+   "home-6",
+   "activities",
+   "events",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Plate: 'Karate · Annual Day · 31 January 2026'. Backs only; no large face.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=nEqrlBRlGRQ&t=92s"
+ },
+ {
+  "id": "v05-karate-group-wide",
+  "video": "V05",
+  "t": 24.0,
+  "kind": "still",
+  "what": "Boys in white gi in fighting stance: a mass karate routine on stage",
+  "who": "about 20 boys, faces small",
+  "plate": "Karate at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் கராத்தே · 2025–26",
+  "alt": "Boys in white karate suits hold a fighting stance together on a stage",
+  "altTa": "வெள்ளைக் கராத்தே உடையில் மாணவர்கள் மேடையில் சேர்ந்து சண்டை நிலையில்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1780,
+   "h": 1080
+  },
+  "blur": [
+   {
+    "x": 1480,
+    "y": 140,
+    "w": 300,
+    "h": 70,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v05-karate-group-wide-1600.webp",
+   "v05-karate-group-wide-1280.webp",
+   "v05-karate-group-wide-720.webp",
+   "v05-karate-group-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "The crop removes most of the earlier-name banner; blur its last visible fragment.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=nEqrlBRlGRQ&t=24s"
+ },
+ {
+  "id": "v06-karate-breakfalls",
+  "video": "V06",
+  "t": 3004.0,
+  "kind": "still",
+  "what": "Boys in white karate suits practise rolls and breakfalls on the dirt ground in front of the school building.",
+  "who": "about 8 boys, small; adults far back",
+  "plate": "Karate rolls on the ground · Sports Meet · 12 January 2019",
+  "plateTa": "மைதானத்தில் கராத்தே உருளல் · விளையாட்டு விழா · 12 ஜனவரி 2019",
+  "alt": "Boys in white karate suits practise rolls on the ground in front of the school building",
+  "altTa": "கராத்தே உடையில் மாணவர்கள் பள்ளிக் கட்டடம் முன் மைதானத்தில் உருளல் பயிற்சி",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-karate-breakfalls-1600.webp",
+   "v06-karate-breakfalls-1280.webp",
+   "v06-karate-breakfalls-720.webp",
+   "v06-karate-breakfalls-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Practice on the real ground, no stunt in this part (2985-3050 s).",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=3004s"
+ },
+ {
+  "id": "v02-kids-floor-exercise",
+  "video": "V02",
+  "t": 690.0,
+  "kind": "still",
+  "what": "Young boys and girls in white do a seated twisting exercise on a hall floor",
+  "who": "about 8 young children (boys and girls)",
+  "plate": "Floor exercises · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "தரைப் பயிற்சிகள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Young boys and girls in white do a seated twisting exercise on a hall floor",
+  "altTa": "வெள்ளை உடையில் சிறுவர் சிறுமியர் தரையில் அமர்ந்து திருப்பும் பயிற்சி செய்கின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 220,
+   "y": 372,
+   "w": 1620,
+   "h": 564
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-kids-floor-exercise-1600.webp",
+   "v02-kids-floor-exercise-1280.webp",
+   "v02-kids-floor-exercise-720.webp",
+   "v02-kids-floor-exercise-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "Corrects the rough map: these are boys AND girls, not girls only. A wide 2.9:1 band crop removes the ordinal banner and the logo.",
+  "notes": "Boys and girls together: never label it as girls' gymnastics.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=690s"
+ },
+ {
+  "id": "v02-badminton-ground",
+  "video": "V02",
+  "t": 718.0,
+  "kind": "still",
+  "what": "Players in black play badminton on a courtyard court",
+  "who": "about 5 boys, 1 man",
+  "plate": "Badminton in the courtyard · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "முற்றத்தில் இறகுப்பந்து · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Players in black play badminton on a courtyard court",
+  "altTa": "கருப்பு உடையில் வீரர்கள் முற்ற மைதானத்தில் இறகுப்பந்து விளையாடுகின்றனர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-badminton-ground-1600.webp",
+   "v02-badminton-ground-1280.webp",
+   "v02-badminton-ground-720.webp",
+   "v02-badminton-ground-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=718s"
+ },
+ {
+  "id": "v02-badminton-aerial",
+  "video": "V02",
+  "t": 725.0,
+  "kind": "still",
+  "what": "A badminton court seen from straight above",
+  "who": "players too small to recognise",
+  "plate": "The badminton court from above · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "மேலிருந்து இறகுப்பந்து மைதானம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A badminton court seen from straight above",
+  "altTa": "நேர் மேலிருந்து இறகுப்பந்து மைதானம்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-badminton-aerial-1600.webp",
+   "v02-badminton-aerial-1280.webp",
+   "v02-badminton-aerial-720.webp",
+   "v02-badminton-aerial-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=725s"
+ },
+ {
+  "id": "v02-volleyball-boys-topdown",
+  "video": "V02",
+  "t": 728.0,
+  "kind": "still",
+  "what": "Boys play volleyball on a sand court, seen from straight above",
+  "who": "about 12 boys, not recognisable",
+  "plate": "Volleyball, boys · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "கைப்பந்து, மாணவர்கள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Boys play volleyball on a sand court, seen from straight above",
+  "altTa": "நேர் மேலிருந்து: மணல் மைதானத்தில் மாணவர்கள் கைப்பந்து",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-volleyball-boys-topdown-1600.webp",
+   "v02-volleyball-boys-topdown-1280.webp",
+   "v02-volleyball-boys-topdown-720.webp",
+   "v02-volleyball-boys-topdown-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=728s"
+ },
+ {
+  "id": "v06-running-race",
+  "video": "V06",
+  "t": 3372.0,
+  "kind": "still",
+  "what": "Boys run a race on the curved track past the building, a woman in black and children watching.",
+  "who": "about 10 boys running, small",
+  "plate": "A race at the Sports Meet · 12 January 2019",
+  "plateTa": "விளையாட்டு விழாவில் ஓட்டப்பந்தயம் · 12 ஜனவரி 2019",
+  "alt": "Boys run a race on the curved track past the building while children watch",
+  "altTa": "கட்டடத்தைக் கடந்து வளைந்த தடத்தில் மாணவர்கள் ஓடுகின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-running-race-1600.webp",
+   "v06-running-race-1280.webp",
+   "v06-running-race-720.webp",
+   "v06-running-race-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities",
+   "events",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "Handheld whip-pan around it (3367-3375 s): use the still only.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=3372s"
+ },
+ {
+  "id": "v06-girls-games-ground",
+  "video": "V06",
+  "t": 3588.0,
+  "kind": "still",
+  "what": "Girls play a table game on the ground: rows of small coloured tables, girls running between them, the building behind.",
+  "who": "about 20 girls, small",
+  "plate": "Girls’ games at the Sports Meet · 12 January 2019",
+  "plateTa": "விளையாட்டு விழாவில் மாணவிகளின் போட்டி · 12 ஜனவரி 2019",
+  "alt": "Girls run between rows of small coloured tables in a game on the ground",
+  "altTa": "மைதானத்தில் வண்ணச் சிறு மேசைகளுக்கு இடையே மாணவிகள் ஓடி விளையாடுகின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-girls-games-ground-1600.webp",
+   "v06-girls-games-ground-1280.webp",
+   "v06-girls-games-ground-720.webp",
+   "v06-girls-games-ground-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities",
+   "events",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=3588s"
+ },
+ {
+  "id": "v06-girls-march-from-behind",
+  "video": "V06",
+  "t": 860.0,
+  "kind": "still",
+  "what": "Girls in white with maroon headscarves march and skip across the ground under trees, towards the left of the camera, two blank placards held up behind.",
+  "who": "about 40 girls, faces small to mid-size, none filling the frame; 2 women in black at the right",
+  "plate": "Girls march at the Sports Meet · 12 January 2019",
+  "plateTa": "விளையாட்டு விழாவில் மாணவிகள் அணிவகுப்பு · 12 ஜனவரி 2019",
+  "alt": "Girls in white with maroon headscarves march across the ground under trees",
+  "altTa": "வெள்ளை உடையும் மெரூன் முக்காடும் அணிந்த மாணவிகள் மரங்களின் கீழ் அணிவகுக்கின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-girls-march-from-behind-1600.webp",
+   "v06-girls-march-from-behind-1280.webp",
+   "v06-girls-march-from-behind-720.webp",
+   "v06-girls-march-from-behind-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities",
+   "our-years",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "Wide and lively; the girls are small. Pair with v06-boys-march-past.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=860s"
+ },
+ {
+  "id": "v06-boys-march-past",
+  "video": "V06",
+  "t": 612.0,
+  "kind": "still",
+  "what": "Boys in white kurtas and caps march in a long line down the track towards the camera, a team placard at the front, the school building behind.",
+  "who": "about 40 boys, small in frame; 1-2 adult women in black far back",
+  "plate": "Boys march at the Sports Meet · 12 January 2019",
+  "plateTa": "விளையாட்டு விழாவில் மாணவர்கள் அணிவகுப்பு · 12 ஜனவரி 2019",
+  "alt": "Boys in white march in a long line down the track",
+  "altTa": "வெள்ளை உடையில் மாணவர்கள் நீண்ட வரிசையில் தடத்தில் அணிவகுக்கின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-boys-march-past-1600.webp",
+   "v06-boys-march-past-1280.webp",
+   "v06-boys-march-past-720.webp",
+   "v06-boys-march-past-1280.jpg"
+  ],
+  "allowedPages": [
+   "activities",
+   "our-years",
+   "events"
+  ],
+  "reviewOnly": false,
+  "reason": "Wide, nobody's face large.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=612s"
+ },
+ {
+  "id": "v06-girls-drill-families-watch",
+  "video": "V06",
+  "t": 3222.0,
+  "kind": "still",
+  "what": "Seen from above, girls in white and maroon headscarves do a drill with coloured scarves and rings on the ground while families sit watching under a long striped tent.",
+  "who": "about 50 girls (backs and tops of heads); 150+ adults in the tent, small; 1 woman teacher in black",
+  "plate": "A girls’ drill while families watch · Sports Meet · 12 January 2019",
+  "plateTa": "குடும்பத்தினர் பார்க்க மாணவிகளின் பயிற்சி அணிவகுப்பு · விளையாட்டு விழா · 12 ஜனவரி 2019",
+  "alt": "From above, girls in white do a drill with coloured scarves on the ground while families watch from a tent",
+  "altTa": "மேலிருந்து: மைதானத்தில் மாணவிகள் வண்ணத் துணிகளுடன் பயிற்சி; கூடாரத்திலிருந்து குடும்பத்தினர் பார்க்கின்றனர்",
+  "when": "2018–19",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 40,
+   "w": 1490,
+   "h": 1040
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v06-girls-drill-families-watch-1280.webp",
+   "v06-girls-drill-families-watch-720.webp",
+   "v06-girls-drill-families-watch-1280.jpg"
+  ],
+  "allowedPages": [
+   "events",
+   "activities",
+   "our-years"
+  ],
+  "reviewOnly": false,
+  "reason": "The best 'everyone watching' picture: girls from above and behind, families too small to identify. Steady hold 3219.5-3226 s.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=3222s"
+ },
+ {
+  "id": "v02-stage-kg-graduation",
+  "video": "V02",
+  "t": 715.0,
+  "kind": "still",
+  "what": "KG children in graduation gowns and caps at microphones",
+  "who": "2 boys and 2 girls (KG)",
+  "plate": "KG graduation on stage · shown in the 2022–23 school film · filmed when the school followed CBSE",
+  "plateTa": "மேடையில் மழலையர் பட்டமளிப்பு · 2022–23 பள்ளிப் படத்தில் · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "KG children in graduation gowns and caps stand at microphones on a stage",
+  "altTa": "பட்டமளிப்பு அங்கியும் தொப்பியும் அணிந்த மழலையர் மேடையில் ஒலிவாங்கிகள் முன்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 160,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-stage-kg-graduation-1600.webp",
+   "v02-stage-kg-graduation-1280.webp",
+   "v02-stage-kg-graduation-720.webp",
+   "v02-stage-kg-graduation-1280.jpg"
+  ],
+  "allowedPages": [
+   "events",
+   "curriculum"
+  ],
+  "reviewOnly": false,
+  "reason": "KG graduation; the year is not shown.",
+  "notes": "The year of the event itself is not known; the plate says only that it is in the 2022–23 film.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=715s"
+ },
+ {
+  "id": "v02-principal-interview",
+  "video": "V02",
+  "t": 95.0,
+  "kind": "still",
+  "what": "Interview: the Principal at her desk",
+  "who": "1 woman; her face fills much of the frame",
+  "plate": "The Principal · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "முதல்வர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A woman seated at a desk in an office",
+  "altTa": "அலுவலக மேசையில் அமர்ந்துள்ள ஒரு பெண்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 880
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 40
+  },
+  "files": [
+   "v02-principal-interview-1600.webp",
+   "v02-principal-interview-1280.webp",
+   "v02-principal-interview-720.webp",
+   "v02-principal-interview-1280.jpg"
+  ],
+  "allowedPages": [
+   "faculty"
+  ],
+  "reviewOnly": true,
+  "reason": "Named adult (rule 9): confirm the name, current role and consent. Never quote.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=95s"
+ },
+ {
+  "id": "v02-correspondent-interview",
+  "video": "V02",
+  "t": 160.0,
+  "kind": "still",
+  "what": "Interview: the Correspondent",
+  "who": "1 man",
+  "plate": "The Correspondent · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "தாளாளர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A man seated, speaking to the camera",
+  "altTa": "கேமராவை நோக்கிப் பேசும் ஒருவர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 880
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 40
+  },
+  "files": [
+   "v02-correspondent-interview-1600.webp",
+   "v02-correspondent-interview-1280.webp",
+   "v02-correspondent-interview-720.webp",
+   "v02-correspondent-interview-1280.jpg"
+  ],
+  "allowedPages": [
+   "faculty",
+   "about"
+  ],
+  "reviewOnly": true,
+  "reason": "Rule 9. The name is already flagged as data-supply.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=160s"
+ },
+ {
+  "id": "v02-secretary-interview",
+  "video": "V02",
+  "t": 226.0,
+  "kind": "still",
+  "what": "Interview: the Secretary",
+  "who": "1 man",
+  "plate": "The Secretary · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "செயலர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A man seated, speaking to the camera",
+  "altTa": "கேமராவை நோக்கிப் பேசும் ஒருவர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 880
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 40
+  },
+  "files": [
+   "v02-secretary-interview-1600.webp",
+   "v02-secretary-interview-1280.webp",
+   "v02-secretary-interview-720.webp",
+   "v02-secretary-interview-1280.jpg"
+  ],
+  "allowedPages": [
+   "faculty",
+   "about"
+  ],
+  "reviewOnly": true,
+  "reason": "Rule 9.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=226s"
+ },
+ {
+  "id": "v02-treasurer-interview",
+  "video": "V02",
+  "t": 445.0,
+  "kind": "still",
+  "what": "Interview: the Treasurer",
+  "who": "1 man",
+  "plate": "The Treasurer · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "பொருளாளர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A man seated, speaking to the camera",
+  "altTa": "கேமராவை நோக்கிப் பேசும் ஒருவர்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 880
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 40
+  },
+  "files": [
+   "v02-treasurer-interview-1600.webp",
+   "v02-treasurer-interview-1280.webp",
+   "v02-treasurer-interview-720.webp",
+   "v02-treasurer-interview-1280.jpg"
+  ],
+  "allowedPages": [
+   "faculty",
+   "about"
+  ],
+  "reviewOnly": true,
+  "reason": "Rule 9.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=445s"
+ },
+ {
+  "id": "v02-staff-training",
+  "video": "V02",
+  "t": 745.0,
+  "kind": "still",
+  "what": "Women staff sit in a training session",
+  "who": "about 15 women",
+  "plate": "A staff training session · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "ஆசிரியர் பயிற்சி அமர்வு · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "Women staff sit in a training session",
+  "altTa": "பயிற்சி அமர்வில் பெண் ஆசிரியர்கள்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-staff-training-1600.webp",
+   "v02-staff-training-1280.webp",
+   "v02-staff-training-720.webp",
+   "v02-staff-training-1280.jpg"
+  ],
+  "allowedPages": [
+   "faculty"
+  ],
+  "reviewOnly": true,
+  "reason": "Adults in a meeting; ask the school.",
+  "notes": null,
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=745s"
+ },
+ {
+  "id": "v02-gate-mother-girl-near",
+  "video": "V02",
+  "t": 12.2,
+  "kind": "still",
+  "what": "Closer: the mother waves goodbye as the girl walks on with her bag, beside the compound wall",
+  "who": "1 mother, 1 girl in front; a man and children by an auto behind",
+  "plate": "A mother says goodbye at the drop-off point · 2022–23 · filmed when the school followed CBSE",
+  "plateTa": "இறக்கிவிடும் இடத்தில் ஒரு தாய் விடைகொடுக்கிறார் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+  "alt": "A mother waves goodbye as a girl walks on with her school bag beside the compound wall",
+  "altTa": "சுற்றுச்சுவர் அருகே பையுடன் செல்லும் மகளுக்கு ஒரு தாய் கையசைக்கிறார்",
+  "when": "2022–23",
+  "era": "filmed when the school followed CBSE",
+  "nameNote": null,
+  "crop": {
+   "x": 320,
+   "y": 0,
+   "w": 1600,
+   "h": 900
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v02-gate-mother-girl-near-1600.webp",
+   "v02-gate-mother-girl-near-1280.webp",
+   "v02-gate-mother-girl-near-720.webp",
+   "v02-gate-mother-girl-near-1280.jpg"
+  ],
+  "allowedPages": [
+   "home-1",
+   "admissions"
+  ],
+  "reviewOnly": true,
+  "reason": "The best 'first morning' moment in V02, but it shows a parent (rule 9). Ask whether this family agrees.",
+  "notes": "Review-only: a parent is identifiable (rule 9). If the family consents, this is the girl picture for Stop 1.",
+  "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=12s"
+ },
+ {
+  "id": "v01-elder-stage-wide",
+  "video": "V01",
+  "t": 120.0,
+  "kind": "still",
+  "what": "Elder in white seated on stage with a microphone; display boards of school photos behind; podium at left",
+  "who": "1 adult man (named in the video title as Correspondent)",
+  "plate": "An elder on the Annual Day stage · 2025–26",
+  "plateTa": "ஆண்டு விழா மேடையில் ஒரு பெரியவர் · 2025–26",
+  "alt": "An elder in white seated on a stage with a microphone",
+  "altTa": "மேடையில் ஒலிவாங்கியுடன் அமர்ந்துள்ள வெள்ளை உடைப் பெரியவர்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 880,
+   "y": 150,
+   "w": 907,
+   "h": 680
+  },
+  "blur": [
+   {
+    "x": 1110,
+    "y": 370,
+    "w": 80,
+    "h": 105,
+    "soft": true
+   }
+  ],
+  "focal": {
+   "x": 25,
+   "y": 50
+  },
+  "files": [
+   "v01-elder-stage-wide-1280.webp",
+   "v01-elder-stage-wide-720.webp",
+   "v01-elder-stage-wide-1280.jpg"
+  ],
+  "allowedPages": [
+   "faculty",
+   "about"
+  ],
+  "reviewOnly": true,
+  "reason": "Named adult: needs the school's confirmation of name, role and consent. Crop x>=420 removes the podium ordinal; the boards still show the earlier name at the top-left of the crop, so crop further or add the name note.",
+  "notes": "Extraction check 5 Nov: re-cropped to drop the podium poster reading '12th Annual Day Function' (rule 2), the standees with the earlier name 'Rightway Islamic Matriculation School' (rule 4) and the screen text; one small photo with a sign blurred.",
+  "youtube": "https://www.youtube.com/watch?v=JHqQVOWAux4&t=120s"
+ },
+ {
+  "id": "v05-wushu-solo",
+  "video": "V05",
+  "t": 300.0,
+  "kind": "still",
+  "what": "A boy in a blue tracksuit performs a Wushu routine",
+  "who": "1 boy, back to camera",
+  "plate": "A Wushu routine at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் வுஷு · 2025–26",
+  "alt": "A boy in a tracksuit performs a Wushu routine on a stage",
+  "altTa": "மேடையில் ஒரு மாணவன் வுஷு செய்கிறான்",
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080
+  },
+  "blur": [],
+  "focal": {
+   "x": 50,
+   "y": 50
+  },
+  "files": [
+   "v05-wushu-solo-1600.webp",
+   "v05-wushu-solo-1280.webp",
+   "v05-wushu-solo-720.webp",
+   "v05-wushu-solo-1280.jpg"
+  ],
+  "allowedPages": [
+   "achievements"
+  ],
+  "reviewOnly": true,
+  "reason": "The jacket implies a state team; Wushu is not in the activities list; a sword is used later in the routine.",
+  "notes": "Review-only until the school supplies the Wushu achievement details.",
+  "youtube": "https://www.youtube.com/watch?v=nEqrlBRlGRQ&t=300s"
+ },
+ {
+  "id": "v07-qirat-audio",
+  "video": "V07",
+  "t": {
+   "in": 69.0,
+   "out": 339.0
+  },
+  "kind": "audio",
+  "what": "Qirat (Qur'an recitation) by a boy at the Annual Day",
+  "who": "children (voice only)",
+  "plate": "Qirat (Qur'an recitation) by a boy at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் ஒரு மாணவனின் கிராஅத் · 2025–26",
+  "alt": null,
+  "altTa": null,
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": null,
+  "blur": [],
+  "focal": null,
+  "files": [
+   "audio/v07-qirat-audio.m4a"
+  ],
+  "allowedPages": [
+   "islamic-education",
+   "home-3"
+  ],
+  "reviewOnly": true,
+  "reason": "Faith audio (rule 10): listening view only, opt-in, whole, review mode only until the school confirms the recording is complete and correct. Never autoplay. On home only through the Stop 3 'Listen' button (05_designer_brief, 04 script); never as a clip.",
+  "notes": "Unchecked: starts after a silence (63.4–68.6) and ends with a pause (338.0–340.8). Nobody has listened to it. The other boy's speech at 341.0–353.3 is NOT included. Extraction check 5 Nov: end moved from 338.0 to 339.0 s; the sound was still loud in the last 0.7 s before 338 and a quiet pause runs 338-341 s, so the clip now ends inside the pause. Measured by loudness only; nobody has listened. Adversarial check 5 Nov: allowedPages had no home key although the spec puts its Listen button at Stop 3; 'home-3' added. Still review-only.",
+  "youtube": "https://www.youtube.com/watch?v=6rU2wcdPy5Y&t=69s"
+ },
+ {
+  "id": "v07-tamil-thai-vazhthu-audio",
+  "video": "V07",
+  "t": {
+   "in": 454.0,
+   "out": 528.6
+  },
+  "kind": "audio",
+  "what": "Tamil Thai Vazhthu, with the hall standing, at the Annual Day",
+  "who": "children (voice only)",
+  "plate": "Tamil Thai Vazhthu, with the hall standing, at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் தமிழ்த்தாய் வாழ்த்து · 2025–26",
+  "alt": null,
+  "altTa": null,
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": null,
+  "blur": [],
+  "focal": null,
+  "files": [
+   "audio/v07-tamil-thai-vazhthu-audio.m4a"
+  ],
+  "allowedPages": [
+   "about"
+  ],
+  "reviewOnly": true,
+  "reason": "Faith or anthem audio (rule 10): listening view only, opt-in, whole, review mode only until the school confirms the recording is complete and correct. Never autoplay, never on home.",
+  "notes": "Unchecked: the last lyric slide ends at about 524 s; the audio fades out 527.0–528.6 as the file ends. About page only (rule 10).",
+  "youtube": "https://www.youtube.com/watch?v=6rU2wcdPy5Y&t=454s"
+ },
+ {
+  "id": "v08-hadith-audio",
+  "video": "V08",
+  "t": {
+   "in": 0.0,
+   "out": 66.8
+  },
+  "kind": "audio",
+  "what": "Hadith recited by a UKG pupil",
+  "who": "children (voice only)",
+  "plate": "Hadith recited by a UKG pupil · 2025–26",
+  "plateTa": "ஒரு UKG மாணவன் ஓதும் ஹதீஸ் · 2025–26",
+  "alt": null,
+  "altTa": null,
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": null,
+  "blur": [],
+  "focal": null,
+  "files": [
+   "audio/v08-hadith-audio.m4a"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": true,
+  "reason": "Faith or anthem audio (rule 10): listening view only, opt-in, whole, review mode only until the school confirms the recording is complete and correct. Never autoplay, never on home.",
+  "notes": "Unchecked: no silence at either end, so the clip may be trimmed. Never on home.",
+  "youtube": "https://www.youtube.com/watch?v=qrdBVwhbYG4&t=0s"
+ },
+ {
+  "id": "v09-arabic-song-audio",
+  "video": "V09",
+  "t": {
+   "in": 4.0,
+   "out": 278.1
+  },
+  "kind": "audio",
+  "what": "Arabic song by Grade 6–7 boys at the Annual Day",
+  "who": "children (voice only)",
+  "plate": "Arabic song by Grade 6–7 boys at the Annual Day · 2025–26",
+  "plateTa": "ஆண்டு விழாவில் 6–7ஆம் வகுப்பு மாணவர்களின் அரபுப் பாடல் · 2025–26",
+  "alt": null,
+  "altTa": null,
+  "when": "2025–26",
+  "era": null,
+  "nameNote": null,
+  "crop": null,
+  "blur": [],
+  "focal": null,
+  "files": [
+   "audio/v09-arabic-song-audio.m4a"
+  ],
+  "allowedPages": [
+   "islamic-education"
+  ],
+  "reviewOnly": true,
+  "reason": "Faith or anthem audio (rule 10): listening view only, opt-in, whole, review mode only until the school confirms the recording is complete and correct. Never autoplay, never on home.",
+  "notes": "Unchecked: the level falls 275.5–278.1 as the file ends (a fade or a cut).",
+  "youtube": "https://www.youtube.com/watch?v=g0S0PbHZ2FY&t=4s"
+ }
+]

@@ -1,0 +1,70 @@
+/* Rightway v4 · academics.css — page-only styles for Academics. Shared parts live in base.css. */
+
+/* ---- how children learn ---- */
+.aca-learn { align-items: center; }
+.aca-learn .sec__head { margin-bottom: 1.5rem; }
+.aca-words { max-width: 40rem; }
+.aca-words__lead {
+  color: var(--rw-navy); font: 500 clamp(1.1875rem, 1rem + 0.8vw, 1.5rem)/1.4 var(--font-display); font-variation-settings: "SOFT" 100;
+}
+html[lang="ta"] .aca-words__lead:not([lang="en"]) { font: 600 calc(clamp(1.1875rem, 1rem + 0.8vw, 1.5rem) * 0.85)/1.5 var(--font-ta-head); }
+.aca-words__p { margin-top: 1.25rem; color: var(--rw-ink-soft); max-width: 52ch; }
+
+.aca-stat {
+  justify-self: end; width: min(100%, 22rem); padding: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); border-radius: var(--r-xl);
+  background: var(--rw-navy); color: var(--rw-ivory); box-shadow: var(--e3, var(--e1));
+  --fg: var(--rw-ivory); --link: var(--rw-gold-300); --focus: var(--rw-gold-300);
+}
+.aca-stat__n { font: 600 clamp(3.5rem, 2.6rem + 3.5vw, 5.5rem)/1 var(--font-display); font-variation-settings: "SOFT" 100; letter-spacing: -0.02em; font-variant-numeric: lining-nums; }
+.aca-stat__p { margin-top: 0.5rem; color: var(--rw-on-dark); font-size: var(--sc-t-sm); line-height: 1.5; }
+.aca-stat .link-arrow { margin-top: 0.75rem; color: var(--rw-gold-300); }
+.aca-stat__more { margin-top: 0.75rem; }
+
+/* ---- science: the national-level box (type only; the V03 project is its own section further down) ---- */
+.aca-sci { display: grid; grid-template-columns: minmax(0, 40rem); align-items: start; }
+.aca-nat {
+  display: grid; gap: 0.9rem; padding: clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem); border-radius: var(--r-xl);
+  background: var(--rw-white); color: var(--rw-navy); text-decoration: none;
+  box-shadow: var(--e1), 0 0 0 1px var(--rw-hair), inset 0 4px 0 var(--rw-blue);
+}
+.aca-nat:hover { box-shadow: var(--e1), 0 0 0 1.5px var(--rw-navy), inset 0 4px 0 var(--rw-blue); }
+.aca-nat__top { display: inline-flex; align-items: center; gap: 10px; }
+.aca-nat__level { font: 700 var(--sc-t-xs)/1.3 var(--font-text); letter-spacing: 0.1em; text-transform: uppercase; color: var(--rw-gold-ink); }
+html[lang="ta"] .aca-nat__level:not([lang="en"]) { text-transform: none; letter-spacing: 0; font-size: 15px; }
+.aca-nat__what { font: 600 var(--sc-t-xl)/1.12 var(--font-display); font-variation-settings: "SOFT" 100; max-width: 16ch; letter-spacing: -0.01em; }
+html[lang="ta"] .aca-nat__what:not([lang="en"]) { font: 600 calc(var(--sc-t-xl) * 0.8)/1.3 var(--font-ta-head); }
+.aca-nat__go { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; font-weight: 700; color: var(--rw-blue); text-decoration: underline; text-underline-offset: 0.22em; }
+.aca-nat__p { margin-top: 1rem; max-width: 52ch; color: var(--rw-ink-soft); font-size: var(--sc-t-sm); line-height: 1.55; }
+
+/* ---- real pictures (v4) ---- */
+/* the lesson picture follows the section's words (it never sits straight under the hero picture) */
+.aca-learn__pic { margin-top: clamp(1.75rem, 1.25rem + 2vw, 3rem); }
+/* Save data serves 720 px files only: never show this picture wider than its own pixels */
+html[data-save] .aca-learn__pic { max-width: 45rem; }
+.aca-learn__pic.photo .photo__pic { max-height: min(62svh, 34rem); }
+html[data-review] .aca-gap.rw-supply { margin-top: 0.75rem; }
+/* rooms in the 2022–23 film: one dated picture per room, words under it on the page, never on the picture */
+.aca-rooms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 0.5rem + 2vw, 2rem); align-items: start; }
+.aca-room { display: grid; gap: 0.6rem; }
+.aca-room > .photo { --photo-max: none; }
+.aca-room h3 { font-size: var(--sc-t-h3); }
+/* a science project from our years: its own sand band, apart from the National Science Fair box */
+.aca-project { background: var(--rw-sand); }
+.aca-project__grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(1.5rem, 1rem + 3vw, 4rem); align-items: center; }
+.aca-project__text > .label { margin-bottom: 0.6rem; }
+.aca-project__p { margin-top: 1rem; max-width: 40ch; color: var(--rw-navy); }
+.aca-project__text .archive__note { max-width: 44ch; }
+.aca-project__pic { --photo-max: 40rem; justify-self: end; }
+
+@media (max-width: 899.98px) {
+  .aca-stat { justify-self: start; width: 100%; }
+  .aca-sci { grid-template-columns: minmax(0, 1fr); }
+  .aca-rooms { grid-template-columns: minmax(0, 1fr); }
+  .aca-project__grid { grid-template-columns: minmax(0, 1fr); }
+  .aca-project__pic { justify-self: stretch; }
+}
+@media (max-width: 599.98px) {
+  .tband__acts .btn { width: 100%; }
+}
+.astrip .dot--academic { box-shadow: 0 0 0 1.5px var(--rw-ivory); }
+@media (max-width: 767.98px) { html[lang="ta"] body[data-page="academics"] .chip { font-size: 15px; } }

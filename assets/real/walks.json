@@ -1,0 +1,1498 @@
+[
+  {
+    "_about": "Scroll-scrubbed walk sequences for the home page (kind \"sequence\"), in walk order (\"order\"; \"intoStop\" = the stop the clip leads into: a number, \"opening\" or \"closing\"). Frames written by lab/real/extract.py --walks: every distinct picture in [in, out] is a candidate; l = landscape set (crop or cropTrack, 1280 wide or native if narrower), p = portrait set (cropP or cropPTrack, 720 wide or native if narrower). reverse=true means frame 0 is the OUT time. blurTrack = one tracked blur box (held outside its keyframes); blurTracks = several, each only between its first and last keyframe. Do NOT rebuild this file with lab/real/build_map.py (it undoes the checked fixes)."
+  },
+  {
+    "id": "walk-opening-drone",
+    "video": "V02",
+    "t": {
+      "in": 2.98,
+      "out": 5.06
+    },
+    "kind": "sequence",
+    "what": "Flying in towards the school building",
+    "who": "none recognisable",
+    "plate": "The school building from the air · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "வானிலிருந்து பள்ளிக் கட்டடம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "Aerial view moving slowly along the front of the school building, two yellow buses in front",
+    "altTa": "பள்ளிக் கட்டடத்தின் முன்பக்கம் வழியே மெதுவாக நகரும் வான்காட்சி",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "nameNote": null,
+    "crop": {
+      "x": 640,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    "cropP": {
+      "x": 740,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": "opening",
+    "poster": "walk-opening-drone-poster",
+    "allowedPages": [
+      "home",
+      "home-opening"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "The whole clean drift (the shot starts at 2.96 s and cuts at 5.08 s). The old front sign is at x 330-640 for the whole shot and the logo bug is bottom-left, so both crops start at x>=640 (landscape 1280x720, portrait 810x1080 from x=740). 50 distinct pictures a second. The portrait crop ends at x=1550, left of the side of the yellow bus, whose painted lettering (school name, address) comes into view low in the frame near the end; the landscape crop ends at y=720, above it.",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=2s",
+    "order": 1
+  },
+  {
+    "id": "walk-opening-steps",
+    "video": "V02",
+    "t": {
+      "in": 38.94,
+      "out": 40.6
+    },
+    "kind": "sequence",
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "nameNote": null,
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "intoStop": "opening",
+    "order": 2,
+    "what": "Flying in over the front gate",
+    "who": "adults and children on the road, too small to recognise",
+    "plate": "Over the front gate towards the school · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "முன் வாயிலின் மேலாகப் பள்ளியை நோக்கி · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "From the air, the camera moves forward over the opening in the front wall; vans stand on the road and people walk in",
+    "altTa": "வானிலிருந்து: முன் சுற்றுச்சுவரின் வாயிலின் மேலாகக் கேமரா முன்னோக்கி நகர்கிறது; சாலையில் வேன்கள் நிற்கின்றன, மக்கள் உள்ளே நடக்கின்றனர்",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "crop": {
+      "x": 420,
+      "y": 0,
+      "w": 1500,
+      "h": 844
+    },
+    "cropP": {
+      "x": 520,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blurTracks": [
+      [
+        {
+          "t": 38.92,
+          "x": 686,
+          "y": 538,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 39.12,
+          "x": 686,
+          "y": 538,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 39.32,
+          "x": 686,
+          "y": 536,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 39.52,
+          "x": 686,
+          "y": 530,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 39.72,
+          "x": 686,
+          "y": 524,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 39.92,
+          "x": 682,
+          "y": 506,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 40.12,
+          "x": 668,
+          "y": 486,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 40.32,
+          "x": 644,
+          "y": 470,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 40.52,
+          "x": 614,
+          "y": 462,
+          "w": 118,
+          "h": 88
+        },
+        {
+          "t": 40.62,
+          "x": 598,
+          "y": 458,
+          "w": 118,
+          "h": 88
+        }
+      ],
+      [
+        {
+          "t": 38.92,
+          "x": 634,
+          "y": 412,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 39.12,
+          "x": 634,
+          "y": 410,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 39.32,
+          "x": 634,
+          "y": 408,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 39.52,
+          "x": 634,
+          "y": 404,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 39.72,
+          "x": 634,
+          "y": 398,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 39.92,
+          "x": 630,
+          "y": 382,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 40.12,
+          "x": 614,
+          "y": 362,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 40.32,
+          "x": 590,
+          "y": 346,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 40.52,
+          "x": 560,
+          "y": 340,
+          "w": 108,
+          "h": 82
+        },
+        {
+          "t": 40.62,
+          "x": 544,
+          "y": 338,
+          "w": 108,
+          "h": 82
+        }
+      ],
+      [
+        {
+          "t": 38.92,
+          "x": 718,
+          "y": 292,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 39.12,
+          "x": 718,
+          "y": 292,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 39.32,
+          "x": 718,
+          "y": 292,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 39.52,
+          "x": 718,
+          "y": 292,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 39.72,
+          "x": 718,
+          "y": 288,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 39.92,
+          "x": 714,
+          "y": 282,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 40.12,
+          "x": 696,
+          "y": 276,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 40.32,
+          "x": 672,
+          "y": 270,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 40.52,
+          "x": 644,
+          "y": 266,
+          "w": 102,
+          "h": 80
+        },
+        {
+          "t": 40.62,
+          "x": 630,
+          "y": 264,
+          "w": 102,
+          "h": 80
+        }
+      ]
+    ],
+    "notes": "First clean part of the gate-to-steps drone move (38.92-45.80 s): the old front sign is on screen from 40.70 s, so this clip stops at 40.60 s; the second clean part is walk-1-door. Crops start at x=420 (logo bug). The number plates of the three vans nearest the camera are blurred in every frame (blurTracks, tracked by template matching, padded).",
+    "allowedPages": [
+      "home",
+      "home-opening"
+    ],
+    "poster": "walk-opening-steps-poster",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=38s"
+  },
+  {
+    "id": "walk-1-auto",
+    "video": "V02",
+    "t": {
+      "in": 14.9,
+      "out": 19.32
+    },
+    "kind": "sequence",
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "nameNote": null,
+    "reviewOnly": true,
+    "reason": "A small child's face fills much of the frame on laptops too; kept for the school to decide.",
+    "intoStop": 1,
+    "order": 3,
+    "what": "Two small children get down from an auto and walk in",
+    "who": "1 girl, 1 boy (KG age)",
+    "plate": "Two small children arrive with their bags · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "இரண்டு சிறு குழந்தைகள் பைகளுடன் வருகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "A small girl and a small boy in white get down from an auto with their school bags and walk past",
+    "altTa": "வெள்ளை உடையில் ஒரு சிறுமியும் ஒரு சிறுவனும் பள்ளிப் பைகளுடன் ஆட்டோவிலிருந்து இறங்கி நடந்து செல்கின்றனர்",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1664,
+      "h": 936
+    },
+    "cropP": {
+      "x": 480,
+      "y": 0,
+      "w": 702,
+      "h": 936
+    },
+    "cropPTrack": [
+      {
+        "t": 14.9,
+        "x": 470,
+        "y": 0
+      },
+      {
+        "t": 17.6,
+        "x": 760,
+        "y": 0
+      },
+      {
+        "t": 19.32,
+        "x": 760,
+        "y": 0
+      }
+    ],
+    "notes": "Still camera; the children move. The whole shot (cut at 14.88 and 19.34 s). Crops end at y=936 (the logo bug is y 937-1042). The source holds each picture for 2 frames (25 a second). The girl's face is about a fifth of the frame height at its largest (15.3-16.4 s), never filling it; at the end her bag passes close to the lens. No plate: only the side of the auto shows. The portrait crop follows the girl slowly to the right (cropPTrack). 6 Nov (QA): on a phone the portrait crop (702 px wide) makes the girl's face fill a tall, narrow screen (p-006 to p-012), so the clip plays only on stages at least 1.2 times as wide as they are high (minAspect, read by walk.js); phones go from the steps flight straight to the gate.",
+    "allowedPages": [
+      "home",
+      "home-1"
+    ],
+    "poster": "walk-1-auto-poster",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=14s",
+    "minAspect": 1.2
+  },
+  {
+    "id": "walk-1-gate",
+    "video": "V06",
+    "t": {
+      "in": 69.4,
+      "out": 73.36
+    },
+    "kind": "sequence",
+    "what": "A boy walks in through the gate",
+    "who": "1 boy from behind",
+    "plate": "A boy walks in through the school gate on Sports Meet day · 12 January 2019",
+    "plateTa": "விளையாட்டு விழா நாளில் ஒரு மாணவன் பள்ளி வாயில் வழியே உள்ளே செல்கிறான் · 12 ஜனவரி 2019",
+    "alt": "Seen from behind, a boy in white walks through the open school gate onto the ground",
+    "altTa": "பின்புறத்திலிருந்து: வெள்ளை உடையில் ஒரு சிறுவன் திறந்த வாயில் வழியே மைதானத்துக்குள் நடக்கிறான்",
+    "when": "2018–19",
+    "era": null,
+    "nameNote": null,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "cropP": {
+      "x": 340,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": 1,
+    "poster": "walk-1-gate-poster",
+    "allowedPages": [
+      "home",
+      "home-1"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "The camera follows him through the gate. Starts at 69.4 s: before that the title card (old logo, the word Graduation) is still fading out. Ends at 73.36 s: the cross-fade into the next shot shows from 73.44 s. His face shows from the side in the first frames; his ID card is too small to read. The banner over the stage is not readable.",
+    "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=69s",
+    "order": 4
+  },
+  {
+    "id": "walk-1-door",
+    "video": "V02",
+    "t": {
+      "in": 43.46,
+      "out": 45.78
+    },
+    "kind": "sequence",
+    "what": "From the gate to the front steps, from the air",
+    "who": "children from above, a teacher",
+    "plate": "Children go in up the front steps · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "மாணவர்கள் முன்படிகளில் ஏறி உள்ளே செல்கின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "From above, the camera turns and tilts down onto children climbing the front steps",
+    "altTa": "மேலிருந்து: முன்படிகளில் ஏறும் குழந்தைகளை நோக்கிக் கேமரா திரும்பித் தாழ்கிறது",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "nameNote": null,
+    "crop": {
+      "x": 420,
+      "y": 110,
+      "w": 1500,
+      "h": 844
+    },
+    "cropP": {
+      "x": 885,
+      "y": 108,
+      "w": 729,
+      "h": 972
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": 1,
+    "poster": "walk-1-door-poster",
+    "allowedPages": [
+      "home",
+      "home-1"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "Second clean part of the gate-to-steps drone move, to its cut at 45.80 s. Crop starts at y=110: at 43.3 s the lower edge of the old front sign is still at y 0-85; x starts at 420 (logo bug). From 43.42 s the source holds each picture for 4 frames (12.5 pictures a second), so every distinct picture is used once (about 29); before 43.42 s is a fast speed ramp, left out. The portrait crop pans left with the door (cropPTrack).",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=43s",
+    "order": 5,
+    "cropPTrack": [
+      {
+        "t": 43.46,
+        "x": 885,
+        "y": 108
+      },
+      {
+        "t": 44.1,
+        "x": 665,
+        "y": 108
+      },
+      {
+        "t": 44.74,
+        "x": 465,
+        "y": 108
+      },
+      {
+        "t": 45.06,
+        "x": 420,
+        "y": 108
+      },
+      {
+        "t": 45.78,
+        "x": 420,
+        "y": 108
+      }
+    ]
+  },
+  {
+    "id": "walk-2-corridor",
+    "video": "V02",
+    "t": {
+      "in": 210.4,
+      "out": 215.82
+    },
+    "kind": "sequence",
+    "what": "Walking down an upstairs corridor",
+    "who": "nobody",
+    "plate": "An upstairs corridor · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "மேல்மாடித் தாழ்வாரம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "A slow forward walk down an empty upstairs corridor, classroom doors on the left, the courtyard on the right",
+    "altTa": "ஆளில்லாத மேல்மாடித் தாழ்வாரத்தில் மெதுவாக முன்னோக்கி நடத்தல்",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "nameNote": null,
+    "crop": {
+      "x": 160,
+      "y": 0,
+      "w": 1600,
+      "h": 900
+    },
+    "cropP": {
+      "x": 567,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": 2,
+    "poster": "walk-2-corridor-poster",
+    "allowedPages": [
+      "home",
+      "home-2"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "The best true first-person forward move in all ten films: the whole dolly to the cut at 215.84 s. Door signs are blurred in every frame: \"VI B\" (blurTrack, keyframes in source px; Stop 2 is UKG), the small plate on the next door and the room-name board above it (blurTracks), until each leaves the crop. The figure in white in a dark doorway on the left at about 213 s is a child; no face is readable. Portrait crop starts at x=567 (> 420) so the logo bug is outside it.",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=210s",
+    "blurTrack": [
+      {
+        "t": 210.42,
+        "x": 561,
+        "y": 301,
+        "w": 156,
+        "h": 123
+      },
+      {
+        "t": 211.74,
+        "x": 506,
+        "y": 270,
+        "w": 169,
+        "h": 134
+      },
+      {
+        "t": 212.4,
+        "x": 430,
+        "y": 252,
+        "w": 190,
+        "h": 142
+      },
+      {
+        "t": 212.73,
+        "x": 381,
+        "y": 232,
+        "w": 190,
+        "h": 148
+      },
+      {
+        "t": 212.98,
+        "x": 327,
+        "y": 217,
+        "w": 199,
+        "h": 149
+      },
+      {
+        "t": 213.4,
+        "x": 235,
+        "y": 200,
+        "w": 180,
+        "h": 120
+      },
+      {
+        "t": 213.8,
+        "x": 100,
+        "y": 145,
+        "w": 205,
+        "h": 135
+      },
+      {
+        "t": 214.2,
+        "x": -40,
+        "y": 70,
+        "w": 190,
+        "h": 150
+      },
+      {
+        "t": 214.6,
+        "x": -320,
+        "y": 0,
+        "w": 200,
+        "h": 150
+      }
+    ],
+    "order": 6,
+    "blurTracks": [
+      [
+        {
+          "t": 210.4,
+          "x": 706,
+          "y": 380,
+          "w": 42,
+          "h": 44
+        },
+        {
+          "t": 211.2,
+          "x": 694,
+          "y": 368,
+          "w": 46,
+          "h": 48
+        },
+        {
+          "t": 211.9,
+          "x": 670,
+          "y": 356,
+          "w": 46,
+          "h": 50
+        },
+        {
+          "t": 212.5,
+          "x": 632,
+          "y": 345,
+          "w": 50,
+          "h": 56
+        },
+        {
+          "t": 212.98,
+          "x": 576,
+          "y": 337,
+          "w": 54,
+          "h": 54
+        },
+        {
+          "t": 213.4,
+          "x": 520,
+          "y": 316,
+          "w": 56,
+          "h": 66
+        },
+        {
+          "t": 213.8,
+          "x": 458,
+          "y": 296,
+          "w": 62,
+          "h": 68
+        },
+        {
+          "t": 214.2,
+          "x": 386,
+          "y": 275,
+          "w": 70,
+          "h": 68
+        },
+        {
+          "t": 214.6,
+          "x": 300,
+          "y": 232,
+          "w": 90,
+          "h": 74
+        },
+        {
+          "t": 215.0,
+          "x": 188,
+          "y": 188,
+          "w": 110,
+          "h": 100
+        },
+        {
+          "t": 215.4,
+          "x": 45,
+          "y": 132,
+          "w": 135,
+          "h": 95
+        },
+        {
+          "t": 215.84,
+          "x": -150,
+          "y": 80,
+          "w": 140,
+          "h": 100
+        }
+      ],
+      [
+        {
+          "t": 210.4,
+          "x": 629,
+          "y": 143,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 211.6,
+          "x": 629,
+          "y": 143,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 211.9,
+          "x": 609,
+          "y": 123,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 212.2,
+          "x": 587,
+          "y": 109,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 212.5,
+          "x": 559,
+          "y": 81,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 212.8,
+          "x": 525,
+          "y": 55,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 213.1,
+          "x": 465,
+          "y": 25,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 213.4,
+          "x": 405,
+          "y": -11,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 213.7,
+          "x": 375,
+          "y": -55,
+          "w": 110,
+          "h": 130
+        },
+        {
+          "t": 214.0,
+          "x": 345,
+          "y": -105,
+          "w": 110,
+          "h": 130
+        }
+      ]
+    ]
+  },
+  {
+    "id": "walk-5-ground-pan",
+    "video": "V06",
+    "t": {
+      "in": 90.16,
+      "out": 95.3
+    },
+    "kind": "sequence",
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "nameNote": null,
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "intoStop": 5,
+    "order": 7,
+    "what": "Along the running track to the stage",
+    "who": "a few small figures, none identifiable",
+    "plate": "The ground and the stage on Sports Meet day · 12 January 2019",
+    "plateTa": "விளையாட்டு விழா நாளில் மைதானமும் மேடையும் · 12 ஜனவரி 2019",
+    "alt": "The camera pans along the running track and its cones to the decorated stage in front of the school building",
+    "altTa": "ஓடுதளம், கூம்புகள் வழியே பள்ளிக் கட்டடம் முன் உள்ள அலங்கார மேடை வரை கேமரா நகர்கிறது",
+    "when": "2018–19",
+    "era": null,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "cropP": {
+      "x": 480,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blurTracks": [
+      [
+        {
+          "t": 90.16,
+          "x": -468,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 90.56,
+          "x": -392,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 90.96,
+          "x": -314,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 91.36,
+          "x": -228,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 91.76,
+          "x": -130,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 92.16,
+          "x": -32,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 92.56,
+          "x": 86,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 92.96,
+          "x": 200,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 93.36,
+          "x": 312,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 93.76,
+          "x": 394,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 94.16,
+          "x": 480,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 94.56,
+          "x": 558,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 94.96,
+          "x": 634,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        },
+        {
+          "t": 95.3,
+          "x": 698,
+          "y": 405,
+          "w": 270,
+          "h": 240
+        }
+      ],
+      [
+        {
+          "t": 90.16,
+          "x": -543,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 90.56,
+          "x": -467,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 90.96,
+          "x": -389,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 91.36,
+          "x": -303,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 91.76,
+          "x": -205,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 92.16,
+          "x": -107,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 92.56,
+          "x": 11,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 92.96,
+          "x": 125,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 93.36,
+          "x": 237,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 93.76,
+          "x": 319,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 94.16,
+          "x": 405,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 94.56,
+          "x": 483,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 94.96,
+          "x": 559,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        },
+        {
+          "t": 95.3,
+          "x": 623,
+          "y": 215,
+          "w": 360,
+          "h": 95
+        }
+      ]
+    ],
+    "notes": "Steady pan (catalogue 89.8-96.3 s). Cross-fades at both ends: the previous shot still shows at 90.00 s and the next from about 95.4 s, so 90.16-95.30 s. V06 has no corner logo. The stage backdrop (event title with \"& Graduation\"), the Arabic front banner and the blue banner above the stage are blurred in every frame (blurTracks, positions from tracking the pan). The \"1 2 3\" podium cards are place numbers, not class ordinals. 6 Nov (QA): on a phone the portrait crop (x 480-1290) brings the 270x240 tracked blur over the stage backdrop to almost half the screen width (a purple smear, p-024 on), so the clip plays only on stages at least 1.2 times as wide as high (minAspect); on a laptop the blurred backdrop sits mostly behind the words panel and the top-banner blur reads as a soft smudge. Phones start Stop 5 with the boys' volleyball.",
+    "allowedPages": [
+      "home",
+      "home-5"
+    ],
+    "poster": "walk-5-ground-pan-poster",
+    "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=90s",
+    "minAspect": 1.2
+  },
+  {
+    "id": "walk-5-volleyball-boys",
+    "video": "V02",
+    "t": {
+      "in": 726.0,
+      "out": 730.98
+    },
+    "kind": "sequence",
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "nameNote": null,
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "intoStop": 5,
+    "order": 8,
+    "what": "Above the boys' volleyball game",
+    "who": "about 12 boys from straight above, not recognisable",
+    "plate": "Volleyball, boys · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "கைப்பந்து, மாணவர்கள் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "Seen from straight above, boys play volleyball on a sand court while the camera turns slowly",
+    "altTa": "நேர் மேலிருந்து: மணல் மைதானத்தில் மாணவர்கள் கைப்பந்து விளையாடுகின்றனர்; கேமரா மெதுவாகச் சுழல்கிறது",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "crop": {
+      "x": 320,
+      "y": 0,
+      "w": 1600,
+      "h": 900
+    },
+    "cropP": {
+      "x": 520,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "notes": "The top-down shot from its cut at 725.98 s to 730.98 s: from about 731.05 s a school bus enters at the top edge with its painted address (with an ordinal street number) readable, so the last 0.5 s before the cut at 731.48 s is left out. Landscape crop ends at y=900 and the portrait crop starts at x=520, so the logo bug is outside both.",
+    "allowedPages": [
+      "home",
+      "home-5"
+    ],
+    "poster": "walk-5-volleyball-boys-poster",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=726s"
+  },
+  {
+    "id": "walk-5-ground",
+    "video": "V02",
+    "t": {
+      "in": 731.5,
+      "out": 735.5
+    },
+    "kind": "sequence",
+    "what": "Over the front ground to the girls’ volleyball",
+    "who": "girls and a woman teacher, small, from above",
+    "plate": "Girls play volleyball on the front ground · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "முன் மைதானத்தில் மாணவிகள் கைப்பந்து விளையாடுகின்றனர் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "From above, the camera drifts over the front ground towards girls playing volleyball",
+    "altTa": "மேலிருந்து: கைப்பந்து விளையாடும் மாணவிகளை நோக்கிக் கேமரா மெதுவாக நகர்கிறது",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "nameNote": null,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 900
+    },
+    "cropP": {
+      "x": 480,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": 5,
+    "poster": "walk-5-ground-poster",
+    "allowedPages": [
+      "home",
+      "home-5"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "Drone, not first person: the whole shot (cuts at 731.48 and 735.52 s). Landscape crop x+w = 1600 removes the old sign on the building at the top right at the start (catalogue: x<=1700) and ends at y=900 (logo bug). Portrait crop x 480-1290 (right of the logo bug, left of the sign). The number plates of the four parked two-wheelers on the left are blurred while they are in frame (blurTracks).",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=731s",
+    "order": 9,
+    "density": {
+      "l": 9,
+      "p": 6
+    },
+    "blurTracks": [
+      [
+        {
+          "t": 731.5,
+          "x": 123,
+          "y": 527,
+          "w": 56,
+          "h": 51
+        },
+        {
+          "t": 733.4,
+          "x": -6,
+          "y": 584,
+          "w": 61,
+          "h": 54
+        },
+        {
+          "t": 735.5,
+          "x": -80,
+          "y": 640,
+          "w": 60,
+          "h": 54
+        }
+      ],
+      [
+        {
+          "t": 731.5,
+          "x": 24,
+          "y": 549,
+          "w": 52,
+          "h": 49
+        },
+        {
+          "t": 733.4,
+          "x": -60,
+          "y": 610,
+          "w": 52,
+          "h": 49
+        }
+      ],
+      [
+        {
+          "t": 731.5,
+          "x": 234,
+          "y": 479,
+          "w": 54,
+          "h": 47
+        },
+        {
+          "t": 733.4,
+          "x": 142,
+          "y": 522,
+          "w": 54,
+          "h": 46
+        },
+        {
+          "t": 735.5,
+          "x": 7,
+          "y": 582,
+          "w": 59,
+          "h": 51
+        }
+      ],
+      [
+        {
+          "t": 731.5,
+          "x": 287,
+          "y": 462,
+          "w": 53,
+          "h": 51
+        },
+        {
+          "t": 733.4,
+          "x": 207,
+          "y": 499,
+          "w": 54,
+          "h": 49
+        },
+        {
+          "t": 735.5,
+          "x": 84,
+          "y": 554,
+          "w": 62,
+          "h": 52
+        }
+      ]
+    ]
+  },
+  {
+    "id": "walk-6-hall",
+    "video": "V07",
+    "t": {
+      "in": 36.4,
+      "out": 41.0
+    },
+    "kind": "sequence",
+    "what": "Walking in to the Annual Day hall",
+    "who": "nobody",
+    "plate": "The entrance of the hired hall for the Annual Day · 2025–26",
+    "plateTa": "ஆண்டு விழாவுக்கான வாடகை அரங்கின் நுழைவாயில் · 2025–26",
+    "alt": "Moving towards the open doors of a hall, up the steps, with no people",
+    "altTa": "அரங்கின் திறந்த கதவுகளை நோக்கிப் படிகள் வழியே நகர்தல்; ஆளில்லை",
+    "when": "2025–26",
+    "era": null,
+    "nameNote": null,
+    "crop": {
+      "x": 800,
+      "y": 330,
+      "w": 1120,
+      "h": 630
+    },
+    "cropP": {
+      "x": 880,
+      "y": 330,
+      "w": 562,
+      "h": 750
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": true,
+    "intoStop": 6,
+    "poster": "walk-6-hall-poster",
+    "allowedPages": [
+      "home",
+      "home-6"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "PLAYED BACKWARDS: the source is a pull-back from the door, so frames are written out-to-in (frame 0 = 41.0 s, last frame = 34.0 s). Starts no earlier than 34.0 s: at 33.82 s glass shards of the shatter transition are still on screen. This is the hired venue, not the campus: the plate says so. The big Tamil name sign over the door is the venue's own name and stays. The venue's foundation plaques left of the door (a former Chief Minister's name, office-bearers, 1-9-1996) and the 'Chamber of Commerce & Industry' board at the far left are kept OUT by re-cropping instead of the old 830x858 tracked blur (which looked broken): measured 6 Nov, the plaques' right edge never passes x~780 (37.0-41.0 s) and is ~600 nearer the door, and the door's left edge stays at x>=820, so the landscape crop is x 800-1920, y 330-960 (1120x630, up-scaled 1.14x) and the portrait crop x 800-1610. No blur. 6 Nov (QA): trimmed to 36.4-41.0 s: before 36.3 s (the end of the walk-in) the camera tilts up until the venue's Tamil name sign fills the top of the frame; and the portrait crop now starts at y 330 like the landscape one (x 880-1442, y 330-1080, 562x750 native), so the sign is never in the picture on a phone either (it sat at y 160-300 through the whole old portrait set).",
+    "youtube": "https://www.youtube.com/watch?v=6rU2wcdPy5Y&t=34s",
+    "order": 10
+  },
+  {
+    "id": "walk-6-hall-reveal",
+    "video": "V07",
+    "t": {
+      "in": 42.6,
+      "out": 44.5
+    },
+    "kind": "sequence",
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "nameNote": null,
+    "reviewOnly": true,
+    "reason": "only the venue's name board fills the picture; nothing of the school or the families (6 Nov QA)",
+    "intoStop": 6,
+    "order": 11,
+    "what": "Inside the hired hall, the stage being made ready",
+    "who": "children and a woman on the stage, small",
+    "plate": "Inside the hired hall before the Annual Day · 2025–26",
+    "plateTa": "ஆண்டு விழாவுக்கு முன் வாடகை அரங்கின் உள்ளே · 2025–26",
+    "alt": "Under the hall's yellow name board the camera pulls back to show the stage being made ready; children gather at the front",
+    "altTa": "அரங்கின் மஞ்சள் பெயர்ப் பலகையின் கீழிருந்து கேமரா பின்னகர்ந்து தயாராகும் மேடையைக் காட்டுகிறது; முன்னே குழந்தைகள் கூடுகின்றனர்",
+    "when": "2025–26",
+    "era": null,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    },
+    "cropP": {
+      "x": 700,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "notes": "Pan and zoom-out. Starts at 42.6 s (paper-shatter transition marks until 42.48 s). Ends at 44.5 s, before a school standee (logo, photo collage), a blue banner and a second standee come into frame at the bottom (its top edge shows from about 44.6 s; checked 6 Nov); trimmed 6 Nov instead of the old large tracked blurs over them. The podium '12th Annual Day Function' (readable from about 47.0 s) is far outside the range. The yellow fascia is the venue's own name (Chamber of Commerce auditorium), as on walk-6-hall. V07 has no corner logo. No blur. 6 Nov (QA): made review-only. For its whole 1.9 s the picture is the venue's yellow name board ('CHAMBER OF COMMERCE PLATINUM ...') over a curtain; it shows nothing of the school or the families, so it fights the words 'Once a year, our families come to watch' and would puzzle a parent. Public page: the walk goes from the hall doors to the families standing in the hall.",
+    "allowedPages": [
+      "home",
+      "home-6"
+    ],
+    "poster": "walk-6-hall-reveal-poster",
+    "youtube": "https://www.youtube.com/watch?v=6rU2wcdPy5Y&t=42s"
+  },
+  {
+    "id": "walk-7-gate-again",
+    "video": "V06",
+    "t": {
+      "in": 77.0,
+      "out": 79.45
+    },
+    "kind": "sequence",
+    "what": "Past the gate post to the open gate",
+    "who": "nobody (tiny figures at the stage)",
+    "plate": "The school gate, open to the ground · Sports Meet · 12 January 2019",
+    "plateTa": "மைதானத்தை நோக்கித் திறந்த பள்ளி வாயில் · விளையாட்டு விழா · 12 ஜனவரி 2019",
+    "alt": "The camera slides past a concrete gate post; the post leaves the frame and the open gate and the ground remain, the Sports Meet stage far beyond",
+    "altTa": "கான்கிரீட் வாயில் தூணைக் கடந்து கேமரா நகர்கிறது; தூண் விலகியதும் திறந்த வாயிலும் மைதானமும், தொலைவில் விளையாட்டு விழா மேடையும் தெரிகின்றன",
+    "when": "2018–19",
+    "era": null,
+    "nameNote": null,
+    "crop": {
+      "x": 0,
+      "y": 200,
+      "w": 1280,
+      "h": 720
+    },
+    "cropP": {
+      "x": 460,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": 7,
+    "poster": "walk-7-gate-again-poster",
+    "allowedPages": [
+      "home",
+      "home-7"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "Sideways, not forward: the camera slides past the gate post to the open gate. Cross-fade from about 79.6 s excluded. A school banner on the fence right of the post (letter fragments only, possibly an earlier name) is kept OUT by re-cropping instead of blurring (the old 540x580 tracked blur looked broken): the clip starts at 77.0 s, when the post's right edge is at x~1340 and moving right (~1470 at 77.6, ~1785 at 78.8), so the landscape crop x 0-1280 (y 200-920, 1:1 pixels) and the portrait crop x 460-1270 always end left of the post's right edge; the post slides out of frame to the right and the open gate and ground remain. No blur.",
+    "youtube": "https://www.youtube.com/watch?v=a4IbTK9pV3c&t=75s",
+    "order": 12
+  },
+  {
+    "id": "walk-closing-assembly",
+    "video": "V02",
+    "t": {
+      "in": 81.32,
+      "out": 89.38
+    },
+    "kind": "sequence",
+    "what": "Rising over the morning assembly",
+    "who": "about 200 children, too small to recognise",
+    "plate": "Morning assembly, seen from straight above · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "நேர் மேலிருந்து காணும் காலைக் கூட்டம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "Seen from straight above, the camera drifts over the boys' rows and the girls' rows in front of the entrance",
+    "altTa": "நேர் மேலிருந்து: நுழைவாயில் முன் வரிசைகளின் மேலே கேமரா மெதுவாக நகர்கிறது",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "nameNote": null,
+    "crop": {
+      "x": 420,
+      "y": 236,
+      "w": 1500,
+      "h": 844
+    },
+    "cropP": {
+      "x": 760,
+      "y": 236,
+      "w": 633,
+      "h": 844
+    },
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "intoStop": "closing",
+    "poster": "walk-closing-assembly-poster",
+    "allowedPages": [
+      "home",
+      "home-closing"
+    ],
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "notes": "The whole top-down hang over the assembly (cuts at 81.30 and 89.40 s). Crop starts at y=236 to cut the roof-edge strip of the old sign (it rises to y<150 during the shot) and at x=420 (logo bug). The school name painted on the side of the yellow bus at the bottom right is blurred while it is in frame (blurTracks).",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=81s",
+    "order": 13,
+    "blurTracks": [
+      [
+        {
+          "t": 81.32,
+          "x": 1715,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        },
+        {
+          "t": 85.3,
+          "x": 1734,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        },
+        {
+          "t": 86.3,
+          "x": 1745,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        },
+        {
+          "t": 87.0,
+          "x": 1800,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        },
+        {
+          "t": 87.7,
+          "x": 1833,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        },
+        {
+          "t": 88.4,
+          "x": 1880,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        },
+        {
+          "t": 89.38,
+          "x": 1930,
+          "y": 975,
+          "w": 100,
+          "h": 110
+        }
+      ]
+    ]
+  },
+  {
+    "id": "walk-closing-drone",
+    "video": "V02",
+    "t": {
+      "in": 63.74,
+      "out": 68.68
+    },
+    "kind": "sequence",
+    "blur": [],
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "reverse": false,
+    "nameNote": null,
+    "reviewOnly": false,
+    "reason": "Calm, steady, no text on screen inside the crop.",
+    "intoStop": "closing",
+    "order": 14,
+    "what": "Flying forward over the morning assembly",
+    "who": "more than 200 children; women teachers at the side",
+    "plate": "Morning assembly from the air · 2022–23 · filmed when the school followed CBSE",
+    "plateTa": "வானிலிருந்து காலைக் கூட்டம் · 2022–23 · பள்ளி CBSE பாடத்திட்டத்தைப் பின்பற்றியபோது படமாக்கப்பட்டது",
+    "alt": "From the air, the camera flies forward over the rows of the morning assembly beside the school building",
+    "altTa": "வானிலிருந்து: பள்ளிக் கட்டடம் அருகே காலைக் கூட்ட வரிசைகளின் மேலாகக் கேமரா முன்னோக்கிப் பறக்கிறது",
+    "when": "2022–23",
+    "era": "filmed when the school followed CBSE",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 810
+    },
+    "cropP": {
+      "x": 520,
+      "y": 0,
+      "w": 810,
+      "h": 1080
+    },
+    "notes": "The whole forward move (cuts at 63.72 and 68.70 s). The old front sign comes in at the right from about 66.2 s and reaches x=1450 at its leftmost (67.0-67.4 s), so the landscape crop is x 0-1440 (ends at y=810, clear of the logo bug) and the portrait crop x 520-1330 (right of the logo bug).",
+    "allowedPages": [
+      "home",
+      "home-closing"
+    ],
+    "poster": "walk-closing-drone-poster",
+    "youtube": "https://www.youtube.com/watch?v=qyeH8cMDLl0&t=63s"
+  }
+]

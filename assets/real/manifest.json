@@ -1,0 +1,1929 @@
+{
+ "_about": "Written by lab/real/extract.py --manifest at 2026-11-06 01:10. Per file {width,height,bytes}; per sequence {frames:{l,p},width,height,pWidth,pHeight,bytes}.",
+ "files": {
+  "v01-elder-stage-wide-1280.jpg": {
+   "width": 907,
+   "height": 680,
+   "bytes": 84700
+  },
+  "v01-elder-stage-wide-1280.webp": {
+   "width": 907,
+   "height": 680,
+   "bytes": 44506
+  },
+  "v01-elder-stage-wide-720.webp": {
+   "width": 720,
+   "height": 540,
+   "bytes": 34732
+  },
+  "v02-ablution-boy-teacher-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 84426
+  },
+  "v02-ablution-boy-teacher-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 34556
+  },
+  "v02-ablution-boy-teacher-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 46396
+  },
+  "v02-ablution-boy-teacher-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 16980
+  },
+  "v02-arabic-teacher-board-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 86891
+  },
+  "v02-arabic-teacher-board-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 36220
+  },
+  "v02-arabic-teacher-board-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 48758
+  },
+  "v02-arabic-teacher-board-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 18294
+  },
+  "v02-assembly-drone-oblique-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 158681
+  },
+  "v02-assembly-drone-oblique-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 93152
+  },
+  "v02-assembly-drone-oblique-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 122534
+  },
+  "v02-assembly-drone-oblique-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 47380
+  },
+  "v02-assembly-girls-boys-close-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 171832
+  },
+  "v02-assembly-girls-boys-close-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 116784
+  },
+  "v02-assembly-girls-boys-close-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 49590
+  },
+  "v02-assembly-topdown-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 157230
+  },
+  "v02-assembly-topdown-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 98174
+  },
+  "v02-assembly-topdown-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 46014
+  },
+  "v02-auto-kg-girl-boy-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 99774
+  },
+  "v02-auto-kg-girl-boy-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 46080
+  },
+  "v02-auto-kg-girl-boy-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 61838
+  },
+  "v02-auto-kg-girl-boy-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 23390
+  },
+  "v02-badminton-aerial-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 137312
+  },
+  "v02-badminton-aerial-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 76746
+  },
+  "v02-badminton-aerial-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 100332
+  },
+  "v02-badminton-aerial-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 38828
+  },
+  "v02-badminton-ground-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 162927
+  },
+  "v02-badminton-ground-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 105956
+  },
+  "v02-badminton-ground-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 138934
+  },
+  "v02-badminton-ground-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 46688
+  },
+  "v02-boys-prayer-standing-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 106319
+  },
+  "v02-boys-prayer-standing-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 52866
+  },
+  "v02-boys-prayer-standing-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 68666
+  },
+  "v02-boys-prayer-standing-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 27408
+  },
+  "v02-class-boys-desks-wide-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 138760
+  },
+  "v02-class-boys-desks-wide-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 76706
+  },
+  "v02-class-boys-desks-wide-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 100748
+  },
+  "v02-class-boys-desks-wide-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 38738
+  },
+  "v02-class-boys-teacher-front-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 117270
+  },
+  "v02-class-boys-teacher-front-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 58848
+  },
+  "v02-class-boys-teacher-front-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 77956
+  },
+  "v02-class-boys-teacher-front-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 29866
+  },
+  "v02-class-boys-writing-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 136970
+  },
+  "v02-class-boys-writing-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 75404
+  },
+  "v02-class-boys-writing-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 99200
+  },
+  "v02-class-boys-writing-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 39894
+  },
+  "v02-class-girls-desks-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 119036
+  },
+  "v02-class-girls-desks-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 56616
+  },
+  "v02-class-girls-desks-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 74846
+  },
+  "v02-class-girls-desks-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 30370
+  },
+  "v02-computer-boys-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 123807
+  },
+  "v02-computer-boys-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 64238
+  },
+  "v02-computer-boys-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 83542
+  },
+  "v02-computer-boys-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 32662
+  },
+  "v02-correspondent-interview-1280.jpg": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 104502
+  },
+  "v02-correspondent-interview-1280.webp": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 47170
+  },
+  "v02-correspondent-interview-1600.webp": {
+   "width": 1600,
+   "height": 880,
+   "bytes": 65578
+  },
+  "v02-correspondent-interview-720.webp": {
+   "width": 720,
+   "height": 396,
+   "bytes": 22420
+  },
+  "v02-corridor-empty-1-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 91483
+  },
+  "v02-corridor-empty-1-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 35664
+  },
+  "v02-corridor-empty-1-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 47938
+  },
+  "v02-corridor-empty-1-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 18550
+  },
+  "v02-drone-building-front-road-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 172089
+  },
+  "v02-drone-building-front-road-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 117222
+  },
+  "v02-drone-building-front-road-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 163252
+  },
+  "v02-drone-building-front-road-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 49208
+  },
+  "v02-drone-gate-road-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 172948
+  },
+  "v02-drone-gate-road-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 122088
+  },
+  "v02-drone-gate-road-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 162652
+  },
+  "v02-drone-gate-road-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 51162
+  },
+  "v02-drone-steps-children-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 168324
+  },
+  "v02-drone-steps-children-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 108470
+  },
+  "v02-drone-steps-children-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 51148
+  },
+  "v02-exam-boys-writing-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 152127
+  },
+  "v02-exam-boys-writing-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 87116
+  },
+  "v02-exam-boys-writing-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 115222
+  },
+  "v02-exam-boys-writing-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 45690
+  },
+  "v02-gate-mother-girl-near-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 131737
+  },
+  "v02-gate-mother-girl-near-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 69552
+  },
+  "v02-gate-mother-girl-near-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 90068
+  },
+  "v02-gate-mother-girl-near-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 36380
+  },
+  "v02-girl-microscope-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 94329
+  },
+  "v02-girl-microscope-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 44110
+  },
+  "v02-girl-microscope-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 56684
+  },
+  "v02-girl-microscope-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 22574
+  },
+  "v02-girls-flasks-board-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 123374
+  },
+  "v02-girls-flasks-board-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 63466
+  },
+  "v02-girls-flasks-board-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 83110
+  },
+  "v02-girls-flasks-board-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 32676
+  },
+  "v02-girls-prayer-rows-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 135199
+  },
+  "v02-girls-prayer-rows-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 71590
+  },
+  "v02-girls-prayer-rows-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 89766
+  },
+  "v02-girls-prayer-rows-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 37960
+  },
+  "v02-hand-writing-pencil-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 77128
+  },
+  "v02-hand-writing-pencil-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 31958
+  },
+  "v02-hand-writing-pencil-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 42854
+  },
+  "v02-hand-writing-pencil-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 16160
+  },
+  "v02-karate-courtyard-wide-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 92032
+  },
+  "v02-karate-courtyard-wide-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 38802
+  },
+  "v02-karate-courtyard-wide-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 50432
+  },
+  "v02-karate-courtyard-wide-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 20656
+  },
+  "v02-kg-girl-writing-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 91514
+  },
+  "v02-kg-girl-writing-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 39158
+  },
+  "v02-kg-girl-writing-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 53232
+  },
+  "v02-kg-girl-writing-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 19790
+  },
+  "v02-kg-room-wide-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 137893
+  },
+  "v02-kg-room-wide-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 76118
+  },
+  "v02-kg-room-wide-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 97322
+  },
+  "v02-kg-room-wide-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 39606
+  },
+  "v02-kg-teacher-picture-book-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 130148
+  },
+  "v02-kg-teacher-picture-book-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 67472
+  },
+  "v02-kg-teacher-picture-book-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 87610
+  },
+  "v02-kg-teacher-picture-book-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 35256
+  },
+  "v02-kg-word-tiles-hands-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 74447
+  },
+  "v02-kg-word-tiles-hands-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 33622
+  },
+  "v02-kg-word-tiles-hands-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 43070
+  },
+  "v02-kg-word-tiles-hands-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 18204
+  },
+  "v02-kids-floor-exercise-1280.jpg": {
+   "width": 1280,
+   "height": 446,
+   "bytes": 71567
+  },
+  "v02-kids-floor-exercise-1280.webp": {
+   "width": 1280,
+   "height": 446,
+   "bytes": 33656
+  },
+  "v02-kids-floor-exercise-1600.webp": {
+   "width": 1600,
+   "height": 557,
+   "bytes": 43840
+  },
+  "v02-kids-floor-exercise-720.webp": {
+   "width": 720,
+   "height": 251,
+   "bytes": 17520
+  },
+  "v02-library-boys-table-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 169246
+  },
+  "v02-library-boys-table-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 102328
+  },
+  "v02-library-boys-table-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 130752
+  },
+  "v02-library-boys-table-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 49242
+  },
+  "v02-library-girls-table-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 119531
+  },
+  "v02-library-girls-table-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 60152
+  },
+  "v02-library-girls-table-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 80396
+  },
+  "v02-library-girls-table-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 32102
+  },
+  "v02-principal-interview-1280.jpg": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 108954
+  },
+  "v02-principal-interview-1280.webp": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 53332
+  },
+  "v02-principal-interview-1600.webp": {
+   "width": 1600,
+   "height": 880,
+   "bytes": 67562
+  },
+  "v02-principal-interview-720.webp": {
+   "width": 720,
+   "height": 396,
+   "bytes": 25664
+  },
+  "v02-quran-boys-seated-close-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 104960
+  },
+  "v02-quran-boys-seated-close-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 49504
+  },
+  "v02-quran-boys-seated-close-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 62640
+  },
+  "v02-quran-boys-seated-close-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 24982
+  },
+  "v02-quran-boys-seated-wide-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 113675
+  },
+  "v02-quran-boys-seated-wide-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 56104
+  },
+  "v02-quran-boys-seated-wide-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 74072
+  },
+  "v02-quran-boys-seated-wide-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 30262
+  },
+  "v02-quran-girl-hands-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 80179
+  },
+  "v02-quran-girl-hands-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 36024
+  },
+  "v02-quran-girl-hands-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 47586
+  },
+  "v02-quran-girl-hands-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 18352
+  },
+  "v02-quran-girls-seated-wide-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 140464
+  },
+  "v02-quran-girls-seated-wide-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 73692
+  },
+  "v02-quran-girls-seated-wide-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 95306
+  },
+  "v02-quran-girls-seated-wide-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 39454
+  },
+  "v02-quran-girls-teacher-reading-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 112320
+  },
+  "v02-quran-girls-teacher-reading-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 51756
+  },
+  "v02-quran-girls-teacher-reading-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 68538
+  },
+  "v02-quran-girls-teacher-reading-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 27386
+  },
+  "v02-secretary-interview-1280.jpg": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 94731
+  },
+  "v02-secretary-interview-1280.webp": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 41750
+  },
+  "v02-secretary-interview-1600.webp": {
+   "width": 1600,
+   "height": 880,
+   "bytes": 55730
+  },
+  "v02-secretary-interview-720.webp": {
+   "width": 720,
+   "height": 396,
+   "bytes": 20922
+  },
+  "v02-silambam-boys-courtyard-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 128225
+  },
+  "v02-silambam-boys-courtyard-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 65896
+  },
+  "v02-silambam-boys-courtyard-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 85620
+  },
+  "v02-silambam-boys-courtyard-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 33090
+  },
+  "v02-silambam-girl-purple-1280.jpg": {
+   "width": 1280,
+   "height": 717,
+   "bytes": 110159
+  },
+  "v02-silambam-girl-purple-1280.webp": {
+   "width": 1280,
+   "height": 717,
+   "bytes": 55582
+  },
+  "v02-silambam-girl-purple-720.webp": {
+   "width": 720,
+   "height": 403,
+   "bytes": 27674
+  },
+  "v02-silambam-girl-white-1280.jpg": {
+   "width": 1280,
+   "height": 717,
+   "bytes": 87431
+  },
+  "v02-silambam-girl-white-1280.webp": {
+   "width": 1280,
+   "height": 717,
+   "bytes": 36644
+  },
+  "v02-silambam-girl-white-720.webp": {
+   "width": 720,
+   "height": 403,
+   "bytes": 18514
+  },
+  "v02-staff-training-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 99922
+  },
+  "v02-staff-training-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 45180
+  },
+  "v02-staff-training-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 61372
+  },
+  "v02-staff-training-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 22840
+  },
+  "v02-stage-kg-graduation-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 171017
+  },
+  "v02-stage-kg-graduation-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 116602
+  },
+  "v02-stage-kg-graduation-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 148058
+  },
+  "v02-stage-kg-graduation-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 49586
+  },
+  "v02-teacher-board-roll-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 98221
+  },
+  "v02-teacher-board-roll-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 43938
+  },
+  "v02-teacher-board-roll-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 58250
+  },
+  "v02-teacher-board-roll-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 22630
+  },
+  "v02-treasurer-interview-1280.jpg": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 71323
+  },
+  "v02-treasurer-interview-1280.webp": {
+   "width": 1280,
+   "height": 704,
+   "bytes": 33290
+  },
+  "v02-treasurer-interview-1600.webp": {
+   "width": 1600,
+   "height": 880,
+   "bytes": 42770
+  },
+  "v02-treasurer-interview-720.webp": {
+   "width": 720,
+   "height": 396,
+   "bytes": 16172
+  },
+  "v02-volleyball-boys-topdown-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 138739
+  },
+  "v02-volleyball-boys-topdown-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 75862
+  },
+  "v02-volleyball-boys-topdown-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 101626
+  },
+  "v02-volleyball-boys-topdown-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 31880
+  },
+  "v02-volleyball-girls-drone-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 170050
+  },
+  "v02-volleyball-girls-drone-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 121036
+  },
+  "v02-volleyball-girls-drone-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 162280
+  },
+  "v02-volleyball-girls-drone-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 49514
+  },
+  "v03-girl-explains-project-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 142189
+  },
+  "v03-girl-explains-project-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 83950
+  },
+  "v03-girl-explains-project-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 41740
+  },
+  "v04-silambam-boys-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 121512
+  },
+  "v04-silambam-boys-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 65574
+  },
+  "v04-silambam-boys-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 87492
+  },
+  "v04-silambam-boys-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 29130
+  },
+  "v04-silambam-girls-1280.jpg": {
+   "width": 1000,
+   "height": 780,
+   "bytes": 100432
+  },
+  "v04-silambam-girls-1280.webp": {
+   "width": 1000,
+   "height": 780,
+   "bytes": 56488
+  },
+  "v04-silambam-girls-720.webp": {
+   "width": 720,
+   "height": 562,
+   "bytes": 36154
+  },
+  "v05-karate-backs-1280.jpg": {
+   "width": 1280,
+   "height": 804,
+   "bytes": 172285
+  },
+  "v05-karate-backs-1280.webp": {
+   "width": 1280,
+   "height": 804,
+   "bytes": 117760
+  },
+  "v05-karate-backs-1600.webp": {
+   "width": 1600,
+   "height": 1005,
+   "bytes": 158512
+  },
+  "v05-karate-backs-720.webp": {
+   "width": 720,
+   "height": 452,
+   "bytes": 49418
+  },
+  "v05-karate-group-wide-1280.jpg": {
+   "width": 1280,
+   "height": 777,
+   "bytes": 172245
+  },
+  "v05-karate-group-wide-1280.webp": {
+   "width": 1280,
+   "height": 777,
+   "bytes": 121154
+  },
+  "v05-karate-group-wide-1600.webp": {
+   "width": 1600,
+   "height": 971,
+   "bytes": 158602
+  },
+  "v05-karate-group-wide-720.webp": {
+   "width": 720,
+   "height": 437,
+   "bytes": 49960
+  },
+  "v05-wushu-solo-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 142456
+  },
+  "v05-wushu-solo-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 87934
+  },
+  "v05-wushu-solo-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 113616
+  },
+  "v05-wushu-solo-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 42244
+  },
+  "v06-boy-walks-in-at-the-gate-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 127991
+  },
+  "v06-boy-walks-in-at-the-gate-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 75110
+  },
+  "v06-boy-walks-in-at-the-gate-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 95266
+  },
+  "v06-boy-walks-in-at-the-gate-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 38714
+  },
+  "v06-boys-march-past-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 160519
+  },
+  "v06-boys-march-past-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 101622
+  },
+  "v06-boys-march-past-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 131990
+  },
+  "v06-boys-march-past-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 49206
+  },
+  "v06-campus-building-and-ground-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 103292
+  },
+  "v06-campus-building-and-ground-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 50604
+  },
+  "v06-campus-building-and-ground-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 65718
+  },
+  "v06-campus-building-and-ground-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 27722
+  },
+  "v06-gate-open-to-the-ground-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 107462
+  },
+  "v06-gate-open-to-the-ground-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 55430
+  },
+  "v06-gate-open-to-the-ground-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 71392
+  },
+  "v06-gate-open-to-the-ground-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 29462
+  },
+  "v06-girls-drill-families-watch-1280.jpg": {
+   "width": 1280,
+   "height": 893,
+   "bytes": 171721
+  },
+  "v06-girls-drill-families-watch-1280.webp": {
+   "width": 1280,
+   "height": 893,
+   "bytes": 108170
+  },
+  "v06-girls-drill-families-watch-720.webp": {
+   "width": 720,
+   "height": 503,
+   "bytes": 49594
+  },
+  "v06-girls-games-ground-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 166234
+  },
+  "v06-girls-games-ground-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 102192
+  },
+  "v06-girls-games-ground-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 130918
+  },
+  "v06-girls-games-ground-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 50386
+  },
+  "v06-girls-march-from-behind-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 171632
+  },
+  "v06-girls-march-from-behind-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 120920
+  },
+  "v06-girls-march-from-behind-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 159662
+  },
+  "v06-girls-march-from-behind-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 50564
+  },
+  "v06-karate-breakfalls-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 151814
+  },
+  "v06-karate-breakfalls-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 92876
+  },
+  "v06-karate-breakfalls-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 119892
+  },
+  "v06-karate-breakfalls-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 48054
+  },
+  "v06-kg-graduation-row-1280.jpg": {
+   "width": 1280,
+   "height": 618,
+   "bytes": 168082
+  },
+  "v06-kg-graduation-row-1280.webp": {
+   "width": 1280,
+   "height": 618,
+   "bytes": 114554
+  },
+  "v06-kg-graduation-row-720.webp": {
+   "width": 720,
+   "height": 347,
+   "bytes": 50216
+  },
+  "v06-running-race-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 130895
+  },
+  "v06-running-race-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 73684
+  },
+  "v06-running-race-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 94876
+  },
+  "v06-running-race-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 38446
+  },
+  "v07-hall-anthem-backs-1280.jpg": {
+   "width": 1280,
+   "height": 740,
+   "bytes": 137945
+  },
+  "v07-hall-anthem-backs-1280.webp": {
+   "width": 1280,
+   "height": 740,
+   "bytes": 80240
+  },
+  "v07-hall-anthem-backs-720.webp": {
+   "width": 720,
+   "height": 416,
+   "bytes": 39694
+  },
+  "v07-qirat-boys-1280.jpg": {
+   "width": 1280,
+   "height": 783,
+   "bytes": 170489
+  },
+  "v07-qirat-boys-1280.webp": {
+   "width": 1280,
+   "height": 783,
+   "bytes": 119396
+  },
+  "v07-qirat-boys-1600.webp": {
+   "width": 1600,
+   "height": 979,
+   "bytes": 162320
+  },
+  "v07-qirat-boys-720.webp": {
+   "width": 720,
+   "height": 440,
+   "bytes": 48956
+  },
+  "v08-ukg-hadith-1280.jpg": {
+   "width": 478,
+   "height": 365,
+   "bytes": 40304
+  },
+  "v08-ukg-hadith-1280.webp": {
+   "width": 478,
+   "height": 365,
+   "bytes": 26326
+  },
+  "v08-ukg-hadith-720.webp": {
+   "width": 478,
+   "height": 365,
+   "bytes": 26326
+  },
+  "v09-boys-sing-line-1280.jpg": {
+   "width": 1280,
+   "height": 640,
+   "bytes": 125862
+  },
+  "v09-boys-sing-line-1280.webp": {
+   "width": 1280,
+   "height": 640,
+   "bytes": 69864
+  },
+  "v09-boys-sing-line-1600.webp": {
+   "width": 1600,
+   "height": 800,
+   "bytes": 90582
+  },
+  "v09-boys-sing-line-720.webp": {
+   "width": 720,
+   "height": 360,
+   "bytes": 33770
+  },
+  "v10-arabic-day-poster-classroom-words-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 128295
+  },
+  "v10-arabic-day-poster-classroom-words-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 70198
+  },
+  "v10-arabic-day-poster-classroom-words-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 91496
+  },
+  "v10-arabic-day-poster-classroom-words-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 36996
+  },
+  "v10-arabic-day-whole-school-seated-1280.jpg": {
+   "width": 1280,
+   "height": 640,
+   "bytes": 171902
+  },
+  "v10-arabic-day-whole-school-seated-1280.webp": {
+   "width": 1280,
+   "height": 640,
+   "bytes": 119950
+  },
+  "v10-arabic-day-whole-school-seated-1600.webp": {
+   "width": 1600,
+   "height": 800,
+   "bytes": 158290
+  },
+  "v10-arabic-day-whole-school-seated-720.webp": {
+   "width": 720,
+   "height": 360,
+   "bytes": 50658
+  },
+  "v10-boy-and-girl-at-two-microphones-1280.jpg": {
+   "width": 1280,
+   "height": 987,
+   "bytes": 172066
+  },
+  "v10-boy-and-girl-at-two-microphones-1280.webp": {
+   "width": 1280,
+   "height": 987,
+   "bytes": 122096
+  },
+  "v10-boy-and-girl-at-two-microphones-720.webp": {
+   "width": 720,
+   "height": 555,
+   "bytes": 51198
+  },
+  "v10-boy-explains-hand-poster-1280.jpg": {
+   "width": 1280,
+   "height": 745,
+   "bytes": 171040
+  },
+  "v10-boy-explains-hand-poster-1280.webp": {
+   "width": 1280,
+   "height": 745,
+   "bytes": 107076
+  },
+  "v10-boy-explains-hand-poster-1600.webp": {
+   "width": 1600,
+   "height": 931,
+   "bytes": 138518
+  },
+  "v10-boy-explains-hand-poster-720.webp": {
+   "width": 720,
+   "height": 419,
+   "bytes": 50196
+  },
+  "v10-girl-explains-her-poster-1280.jpg": {
+   "width": 1280,
+   "height": 864,
+   "bytes": 128894
+  },
+  "v10-girl-explains-her-poster-1280.webp": {
+   "width": 1280,
+   "height": 864,
+   "bytes": 61060
+  },
+  "v10-girl-explains-her-poster-1600.webp": {
+   "width": 1600,
+   "height": 1080,
+   "bytes": 79322
+  },
+  "v10-girl-explains-her-poster-720.webp": {
+   "width": 720,
+   "height": 486,
+   "bytes": 31274
+  },
+  "v10-girl-shapes-poster-1280.jpg": {
+   "width": 1280,
+   "height": 838,
+   "bytes": 153801
+  },
+  "v10-girl-shapes-poster-1280.webp": {
+   "width": 1280,
+   "height": 838,
+   "bytes": 86694
+  },
+  "v10-girl-shapes-poster-1600.webp": {
+   "width": 1600,
+   "height": 1047,
+   "bytes": 110544
+  },
+  "v10-girl-shapes-poster-720.webp": {
+   "width": 720,
+   "height": 471,
+   "bytes": 43966
+  },
+  "walk-1-auto-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 105058
+  },
+  "walk-1-auto-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 49042
+  },
+  "walk-1-auto-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 65512
+  },
+  "walk-1-auto-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 26448
+  },
+  "walk-1-door-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 154588
+  },
+  "walk-1-door-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 91520
+  },
+  "walk-1-door-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 47586
+  },
+  "walk-1-gate-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 126858
+  },
+  "walk-1-gate-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 70632
+  },
+  "walk-1-gate-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 90944
+  },
+  "walk-1-gate-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 37614
+  },
+  "walk-2-corridor-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 86115
+  },
+  "walk-2-corridor-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 32986
+  },
+  "walk-2-corridor-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 43014
+  },
+  "walk-2-corridor-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 17406
+  },
+  "walk-5-ground-pan-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 100372
+  },
+  "walk-5-ground-pan-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 50560
+  },
+  "walk-5-ground-pan-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 65628
+  },
+  "walk-5-ground-pan-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 26394
+  },
+  "walk-5-ground-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 170593
+  },
+  "walk-5-ground-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 118294
+  },
+  "walk-5-ground-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 163176
+  },
+  "walk-5-ground-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 50612
+  },
+  "walk-5-volleyball-boys-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 120424
+  },
+  "walk-5-volleyball-boys-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 59880
+  },
+  "walk-5-volleyball-boys-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 79588
+  },
+  "walk-5-volleyball-boys-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 28140
+  },
+  "walk-6-hall-poster-1280.jpg": {
+   "width": 1120,
+   "height": 630,
+   "bytes": 90159
+  },
+  "walk-6-hall-poster-1280.webp": {
+   "width": 1120,
+   "height": 630,
+   "bytes": 42460
+  },
+  "walk-6-hall-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 67024
+  },
+  "walk-6-hall-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 25530
+  },
+  "walk-6-hall-reveal-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 85688
+  },
+  "walk-6-hall-reveal-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 41802
+  },
+  "walk-6-hall-reveal-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 55854
+  },
+  "walk-6-hall-reveal-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 20202
+  },
+  "walk-7-gate-again-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 88436
+  },
+  "walk-7-gate-again-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 42370
+  },
+  "walk-7-gate-again-poster-1600.webp": {
+   "width": 1600,
+   "height": 900,
+   "bytes": 52498
+  },
+  "walk-7-gate-again-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 22464
+  },
+  "walk-closing-assembly-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 163264
+  },
+  "walk-closing-assembly-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 103646
+  },
+  "walk-closing-assembly-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 47802
+  },
+  "walk-closing-drone-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 135808
+  },
+  "walk-closing-drone-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 74706
+  },
+  "walk-closing-drone-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 36400
+  },
+  "walk-opening-drone-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 165326
+  },
+  "walk-opening-drone-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 104100
+  },
+  "walk-opening-drone-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 48762
+  },
+  "walk-opening-steps-poster-1280.jpg": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 171589
+  },
+  "walk-opening-steps-poster-1280.webp": {
+   "width": 1280,
+   "height": 720,
+   "bytes": 122708
+  },
+  "walk-opening-steps-poster-720.webp": {
+   "width": 720,
+   "height": 405,
+   "bytes": 50618
+  },
+  "audio/v07-qirat-audio.m4a": {
+   "bytes": 3295596,
+   "duration": 270.0
+  },
+  "audio/v07-tamil-thai-vazhthu-audio.m4a": {
+   "bytes": 911933,
+   "duration": 74.6
+  },
+  "audio/v08-hadith-audio.m4a": {
+   "bytes": 816521,
+   "duration": 66.8
+  },
+  "audio/v09-arabic-song-audio.m4a": {
+   "bytes": 3354118,
+   "duration": 274.1
+  }
+ },
+ "sequences": {
+  "walk/walk-1-auto": {
+   "frames": {
+    "l": 53,
+    "p": 33
+   },
+   "bytes": {
+    "l": 1398372,
+    "p": 533724
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 702,
+   "pHeight": 936
+  },
+  "walk/walk-1-door": {
+   "frames": {
+    "l": 30,
+    "p": 20
+   },
+   "bytes": {
+    "l": 1776730,
+    "p": 847520
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-1-gate": {
+   "frames": {
+    "l": 48,
+    "p": 30
+   },
+   "bytes": {
+    "l": 2014526,
+    "p": 971400
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-2-corridor": {
+   "frames": {
+    "l": 65,
+    "p": 41
+   },
+   "bytes": {
+    "l": 1220252,
+    "p": 588776
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-5-ground": {
+   "frames": {
+    "l": 36,
+    "p": 24
+   },
+   "bytes": {
+    "l": 3322426,
+    "p": 1178428
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-5-ground-pan": {
+   "frames": {
+    "l": 62,
+    "p": 39
+   },
+   "bytes": {
+    "l": 1729630,
+    "p": 629844
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-5-volleyball-boys": {
+   "frames": {
+    "l": 60,
+    "p": 37
+   },
+   "bytes": {
+    "l": 2048594,
+    "p": 733904
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-6-hall": {
+   "frames": {
+    "l": 55,
+    "p": 35
+   },
+   "bytes": {
+    "l": 1375800,
+    "p": 499182
+   },
+   "width": 1120,
+   "height": 630,
+   "pWidth": 562,
+   "pHeight": 750
+  },
+  "walk/walk-6-hall-reveal": {
+   "frames": {
+    "l": 30,
+    "p": 20
+   },
+   "bytes": {
+    "l": 669402,
+    "p": 280054
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-7-gate-again": {
+   "frames": {
+    "l": 30,
+    "p": 20
+   },
+   "bytes": {
+    "l": 881384,
+    "p": 316704
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-closing-assembly": {
+   "frames": {
+    "l": 71,
+    "p": 45
+   },
+   "bytes": {
+    "l": 3434892,
+    "p": 951118
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 633,
+   "pHeight": 844
+  },
+  "walk/walk-closing-drone": {
+   "frames": {
+    "l": 59,
+    "p": 37
+   },
+   "bytes": {
+    "l": 2918950,
+    "p": 1192924
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-opening-drone": {
+   "frames": {
+    "l": 30,
+    "p": 20
+   },
+   "bytes": {
+    "l": 1303128,
+    "p": 878490
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  },
+  "walk/walk-opening-steps": {
+   "frames": {
+    "l": 30,
+    "p": 20
+   },
+   "bytes": {
+    "l": 3083526,
+    "p": 1115084
+   },
+   "width": 1280,
+   "height": 720,
+   "pWidth": 720,
+   "pHeight": 960
+  }
+ }
+}
