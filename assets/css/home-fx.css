@@ -1,0 +1,132 @@
+/* Rightway v4 · home-fx.css — the brand and scroll pass (Nov 2026), loaded after home.css.
+   - The height ruler is gone; the header's red/blue progress line (base.css §20) replaces it.
+   - Words no longer sit in tinted cards: they sit straight on the film over a dark scrim that fades with
+     them, in white, with the logo's red for labels and accents. Contrast is measured against the worst
+     case (a pure white frame under the scrim): white text ≥ 5.5:1 everywhere inside a panel.
+   - The headline and each stop's line arrive word by word, driven by walk.js's --p (a function of the
+     scroll position). Calm, Save data and short screens keep the flat layout (home.css), untouched here. */
+
+/* ----------------------------------------------------- no ruler, no chip --- */
+.is-walk.is-wide .home-ruler { display: none !important; }
+body[data-page="home"] .hdr__slot { display: none !important; }
+
+/* ------------------------------------------------------------ the stage --- */
+.is-walk .home-stage { background: #03081F; }
+.is-walk .home-media { perspective: 1600px; perspective-origin: 50% 45%; background: #03081F; }
+.home-layer { backface-visibility: hidden; transform-origin: 50% 50%; }
+/* a slight edge darkening on every frame: depth, and a calmer ground for the plate */
+.is-walk .home-media::after {
+  content: ""; position: absolute; inset: 0; z-index: 900; pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 55%, rgb(3 8 31 / .38) 100%);
+}
+.is-walk .home-plate { background: rgb(3 8 31 / .82); color: #fff; border-radius: 6px; box-shadow: none; backdrop-filter: none; }
+
+/* ------------------------------------------------ words on the film --- */
+.home-walk.is-walk .home-stop, .home-walk.is-walk .home-walkband {
+  --fg: #FFFFFF; --fg-soft: #DCE1EE; --fg-muted: #CBD2E2;
+  --link: #FFFFFF; --focus: #FFFFFF; --label: var(--rw-gold-300); --line: rgb(255 255 255 / .3);
+  background: none; box-shadow: none; color: var(--fg);
+  padding: 0; border-radius: 0;
+}
+.home-walk.is-walk.is-wide .home-stop, .home-walk.is-walk.is-wide .home-walkband { left: clamp(28px, 4.2vw, 72px); bottom: calc(36px + var(--strip, 0px)); }
+.home-walk.is-walk.is-wide .home-stop[data-side="r"] { left: auto; right: clamp(28px, 4.2vw, 72px); bottom: calc(44px + var(--qbar-h) + var(--strip, 0px)); }
+/* the scrim: wide on the panel's side, fading to nothing toward the middle of the frame and toward the top */
+.home-walk.is-walk .home-stop::before, .home-walk.is-walk .home-walkband::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -260px; right: -58%; top: -42vh; bottom: -80px;
+  background: linear-gradient(90deg, rgb(3 8 31 / .9) 0%, rgb(3 8 31 / .86) 62%, rgb(3 8 31 / 0) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 42vh); mask-image: linear-gradient(to bottom, transparent 0, #000 42vh);
+}
+.home-walk.is-walk.is-wide .home-stop[data-side="r"]::before {
+  left: -58%; right: -260px;
+  background: linear-gradient(270deg, rgb(3 8 31 / .9) 0%, rgb(3 8 31 / .86) 62%, rgb(3 8 31 / 0) 100%);
+}
+/* phones and tablets: one band across the bottom of the frame */
+.home-walk.is-walk.is-stack .home-stop, .home-walk.is-walk.is-stack .home-walkband { padding: 0 16px 14px; border-radius: 0; }
+.home-walk.is-walk.is-stack .home-stop::before, .home-walk.is-walk.is-stack .home-walkband::before {
+  left: -100vw; right: -100vw; top: -24vh; bottom: -40px;
+  background: rgb(3 8 31 / .9);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 24vh); mask-image: linear-gradient(to bottom, transparent 0, #000 24vh);
+}
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .home-walk.is-walk.is-stack .home-stop, .home-walk.is-walk.is-stack .home-walkband { left: 32px; bottom: 32px; padding: 0; }
+}
+
+/* ------------------------------------------------------------ typography --- */
+/* 1 narrative headline (Fraunces, large, tight) · 2 the stop's line · 3 supporting text · 4 small red labels · 5 buttons */
+.is-walk .home-h1 { font-size: clamp(2.5rem, 1.35rem + 2.6vw, 3.75rem); line-height: 0.98; letter-spacing: -0.03em; max-width: 11ch; color: #fff; text-wrap: balance; }
+.is-walk .home-h1 .w:last-child { color: var(--rw-red); }
+.is-walk .home-line { font-size: clamp(1.875rem, 1.25rem + 1.35vw, 2.625rem); line-height: 1.08; letter-spacing: -0.02em; max-width: 15ch; color: #fff; text-wrap: balance; }
+.is-walk .home-h2 {
+  display: inline-flex; align-items: center; gap: 10px;
+  color: var(--rw-gold-300); font-size: 14px; letter-spacing: 0.14em;
+}
+.is-walk .home-h2::before { content: ""; width: 28px; height: 3px; border-radius: 2px; background: var(--rw-red); flex: none; }
+html[lang="ta"] .is-walk .home-h2 { font-size: 15px; letter-spacing: 0; }
+.is-walk .home-second, .is-walk .home-src, .is-walk .home-chips { color: var(--fg-soft); }
+.is-walk .home-stop .chip { color: inherit; }
+/* buttons on the dark scrim */
+.home-walk.is-walk :is(.home-stop, .home-walkband) .btn--primary { --btn-bg: #fff; --btn-fg: var(--rw-blue); --btn-bd: #fff; }
+.home-walk.is-walk :is(.home-stop, .home-walkband) .btn--primary:hover { --btn-bg: var(--rw-blue-50); --btn-bd: var(--rw-blue-50); }
+.home-walk.is-walk :is(.home-stop, .home-walkband) .btn--secondary { --btn-fg: #fff; --btn-bd: rgb(255 255 255 / .85); --btn-bg: rgb(3 8 31 / .35); }
+.home-walk.is-walk :is(.home-stop, .home-walkband) .btn--secondary:hover { --btn-bg: rgb(255 255 255 / .12); }
+.home-walk.is-walk :is(.home-stop, .home-walkband) .btn--quiet { --btn-fg: #fff; }
+.home-walk.is-walk .home-walkon { --btn-bg: var(--rw-red); --btn-bd: var(--rw-red); --btn-fg: #fff; font-weight: 700; }
+.home-walk.is-walk .home-walkon:hover { --btn-bg: #E00000; --btn-bd: #E00000; }
+.home-walk.is-walk .home-frame { background: rgb(255 255 255 / .1); color: #fff; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .25); }
+.home-walk.is-walk .home-frame__small { color: var(--fg-soft); }
+
+/* word by word: each word rises a little and fades in as the panel's --p goes 0 → 1 (no timers) */
+.is-walk .home-stop .w {
+  display: inline-block;
+  --k: clamp(0, calc(var(--p, 1) * (var(--n, 6) + 2.5) - var(--i, 0)), 1);
+  opacity: var(--k);
+  transform: translate3d(0, calc((1 - var(--k)) * 0.42em), 0);
+}
+
+/* --------------------------------------------- the ending: back at the gate --- */
+.home-close {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: min(88svh, 52rem); display: grid; align-items: end;
+  padding-block: clamp(5rem, 3rem + 10vw, 11rem) clamp(2.5rem, 1.5rem + 3vw, 4.5rem);
+  background: var(--tone-dusk); color: #fff;
+}
+.home-close__bg.photo { position: absolute; inset: 0; z-index: -2; width: auto; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #03081F; }
+.home-close__bg .photo__pic { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; background: #03081F; }
+.home-close__bg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.home-close__bg .photo__plate { position: absolute; right: 12px; top: 12px; z-index: 2; margin: 0; max-width: min(30rem, 80%); background: rgb(3 8 31 / .82); color: #fff; border-radius: 6px; padding: 6px 10px; font-size: 14px; }
+/* the scrim: the logo's deep blue rising from the bottom, so the words always sit on ≥ 0.88 blue */
+.home-close::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(to top, rgb(0 14 92 / .94) 0%, rgb(0 14 92 / .9) 46%, rgb(0 14 92 / .35) 78%, rgb(0 14 92 / .15) 100%),
+    radial-gradient(70% 60% at 85% 100%, rgb(0 0 255 / .35), transparent 70%);
+}
+.home-close__in { display: grid; gap: clamp(1.25rem, 1rem + 1vw, 2rem); }
+.home-close__h {
+  font-size: clamp(3rem, 1.6rem + 6vw, 7.5rem); line-height: 0.92; letter-spacing: -0.04em; max-width: 11ch; color: #fff;
+}
+.home-close__h::after { content: ""; display: block; width: clamp(64px, 8vw, 120px); height: 6px; margin-top: clamp(1rem, 0.8rem + 1vw, 1.75rem); border-radius: 3px; background: var(--rw-red); }
+.home-close__acts { gap: 12px; }
+.home-close .btn--primary { --btn-bg: #fff; --btn-fg: var(--rw-blue); --btn-bd: #fff; }
+.home-close .btn--primary:hover { --btn-bg: var(--rw-blue-50); --btn-bd: var(--rw-blue-50); }
+.home-close .btn--secondary { --btn-fg: #fff; --btn-bd: rgb(255 255 255 / .8); --fg: #fff; }
+.home-close .btn--secondary:hover { --btn-bg: rgb(255 255 255 / .12); }
+.home-close__info { margin: 0; font: 500 var(--sc-t-sm)/1.5 var(--font-text); color: #DCE1F5; }
+html[lang="ta"] .home-close__h:not([lang="en"]) { font-size: clamp(2rem, 1.4rem + 3vw, 3.5rem); line-height: 1.25; }
+@media (max-width: 767.98px) {
+  .home-close { min-height: 0; padding-block: 9rem 2.5rem; }
+  .home-close__acts .btn { flex: 1 1 100%; justify-content: center; }
+}
+/* the closing picture moves a little with the scroll where the browser can tie it to scroll (never in Calm) */
+@supports (animation-timeline: view()) {
+  html:not([data-calm]) .home-close__bg img { animation: rw-close-push linear both; animation-timeline: view(); animation-range: entry 0% exit 40%; }
+  @keyframes rw-close-push { from { transform: scale(1.14) translateY(-3%); } to { transform: scale(1) translateY(0); } }
+}
+
+/* phones: the ruler chip is gone, so the school's logo and name come back into the home header */
+@media (max-width: 399.98px) {
+  body[data-page="home"] .brand { display: inline-grid; }
+  body[data-page="home"] .brand__sub { display: none; }
+  body[data-page="home"] .brand { grid-template-rows: auto; row-gap: 0; }
+}

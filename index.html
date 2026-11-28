@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="assets/css/base.css">
 <!-- ===================== RW3:HEAD — END ======================= -->
 <link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/home-fx.css">
 <script>
 /* Tamil DRAFTS for the home page (to be rewritten by a Tamil writer and approved by the school) */
 window.RW_TA = {
@@ -156,7 +157,7 @@ window.RW_LISTEN = {
 
 <header class="hdr" data-hdr>
   <div class="hdr__in">
-    <a class="brand" href="index.html">
+    <a class="brand" href="index.html"><img class="brand__logo" src="assets/brand/logo-192.webp" srcset="assets/brand/logo-192.webp 192w, assets/brand/logo-384.webp 384w" sizes="56px" width="192" height="189" alt="" decoding="async">
       <span class="brand__name">Rightway</span>
       <span class="brand__sub">Matriculation School</span>
       <span class="sr-only">, home</span>
@@ -577,8 +578,16 @@ window.RW_LISTEN = {
 
   <!-- CLOSING LINE (dusk) -->
   <section class="home-close" aria-labelledby="home-close-h">
-    <div class="wrap">
+    <!-- the school from the air again: the bookend to the opening flight (real still, plate kept) -->
+    <figure class="home-close__bg" data-photo="v02-drone-building-front-road" data-use="home" data-sizes="100vw"></figure>
+    <div class="wrap home-close__in">
       <h2 class="home-close__h" id="home-close-h" data-i18n="home.close">Still in the making.</h2>
+      <div class="cluster home-close__acts">
+        <a class="btn btn--primary btn--lg" href="admissions.html" data-i18n="nav.admissions">Admissions</a>
+        <button class="btn btn--secondary btn--lg" type="button" data-open="rw-enquiry" aria-controls="rw-enquiry" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-enquire"/></svg><span data-i18n="qa.enq">Enquire</span></button>
+        <a class="btn btn--secondary btn--lg" href="tel:+917708050500"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg><span><span data-i18n="qa.call">Call</span>&nbsp;+91 77080 50500</span></a>
+      </div>
+      <p class="home-close__info"><span data-i18n="home.chipPlace">Avaniyapuram, Madurai</span> · <span data-i18n="strip.hours">8:50 AM – 4:10 PM</span></p>
     </div>
   </section>
 
@@ -621,7 +630,7 @@ window.RW_LISTEN = {
 <footer class="foot on-dark" data-foot>
   <div class="foot__in">
     <div class="foot__brand">
-      <p class="brand brand--foot"><span class="brand__name">Rightway</span><span class="brand__sub">Matriculation School</span></p>
+      <p class="brand brand--foot"><img class="brand__logo" src="assets/brand/logo-192.webp" srcset="assets/brand/logo-192.webp 192w, assets/brand/logo-384.webp 384w" sizes="56px" width="192" height="189" alt="" decoding="async"><span class="brand__name">Rightway</span><span class="brand__sub">Matriculation School</span></p>
       <p class="foot__school"><span data-i18n="foot.since">Founded in 2011</span> · <span data-i18n="foot.managed">Managed by Alhidhaya Educational Trust</span></p>
       <p class="foot__school" data-supply="Confirm the Correspondent's name, title and spelling"><span data-i18n="foot.corr">Correspondent</span>: Alhaj Abdul Azeez</p>
       <p class="foot__school" data-supply="Which former name(s) to show after “Formerly known as”" hidden><span data-i18n="foot.formerly">Formerly known as</span> …</p>

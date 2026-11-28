@@ -33,38 +33,38 @@
   --rw-navy: #101D35;
   --rw-navy-700: #1A2A4A;
   --rw-navy-600: #263B63;
-  --rw-ivory: #FAF9F5;
-  --rw-sand: #F3EEE3;
-  --rw-linen: #EAE3D3;
+  --rw-ivory: #FBFBFC;        /* brand: clean white */
+  --rw-sand: #F1F2F5;         /* brand: light neutral grey surface */
+  --rw-linen: #E4E5EA;        /* brand: the logo ground grey (#E4E4E4) */
   --rw-white: #FFFFFF;
   --rw-ink: #101D35;          /* navy text on light: 15.96 on ivory */
   --rw-ink-soft: #3A4558;     /* body on ivory/sand: 9.18 / 8.36 */
   --rw-ink-muted: #5A6375;    /* captions >= 16px on ivory/white only: 5.73 / 6.04 */
   --rw-on-dark: #C9D2E0;      /* body on navy: 11.03 */
-  --rw-emerald: #176B50;      /* text on ivory / ivory on it: 6.12 */
-  --rw-emerald-700: #0E4A37;  /* listening view ground */
-  --rw-mint: #E4F1EA;
-  --rw-gold: #C8A45D;         /* FILL only (navy on gold 7.14); never text on light */
-  --rw-gold-300: #E2C98F;     /* labels on dark: 10.39 on navy */
-  --rw-gold-ink: #7A5A1C;     /* the only gold text on light: 6.03 */
-  --rw-gold-100: #F6EEDC;
-  --rw-red: #E50914;          /* logo dot only (decorative) */
-  --rw-red-ink: #B3121B;      /* dates, "open" labels, errors on ivory: 6.60 */
+  --rw-emerald: #0000D6;      /* brand: action blue (was emerald); white on it 10.4 */
+  --rw-emerald-700: #00009E;  /* listening view ground */
+  --rw-mint: #E8EAFF;
+  --rw-gold: #FF0000;         /* brand: logo red, accents and FILLS only (never small text on light) */
+  --rw-gold-300: #FF8A8A;     /* brand: red labels on dark: 7.6 on night */
+  --rw-gold-ink: #C40000;     /* brand: red label text on light: 6.0 on white, 5.4 on grey */
+  --rw-gold-100: #FFECEC;
+  --rw-red: #FF0000;          /* logo red (sampled): large type (4.0 on white) and accents only */
+  --rw-red-ink: #C40000;      /* dates, "open" labels, errors on ivory: 6.60 */
   --rw-red-50: #FCEBEC;
-  --rw-blue: #1515D9;         /* links + focus on light: 9.31 / 8.48 */
-  --rw-blue-50: #E3E6FB;
+  --rw-blue: #0000FF;         /* logo blue (sampled): links + focus on light: 8.6 on white */
+  --rw-blue-50: #E8EAFF;
   --rw-input: #7D8597;        /* input borders on ivory: 3.51 (non-text) */
   --rw-hair: rgb(16 29 53 / .12);
   --rw-hair-strong: rgb(16 29 53 / .24);
 
   /* time-of-day thread: one tone per stop (brief §2.3) */
-  --tone-morning: #DCEBF5;    /* stops 1–2 · 8:50/9:00 */
-  --tone-morning-2: #EEF5FA;  /* stop 3 · 10:30 */
-  --tone-noon: #F6F1E4;       /* stop 4 · 12:00 */
-  --tone-afternoon: #F4E4C1;  /* stop 5 · 3:00 */
+  --tone-morning: #EEF0FF;    /* stops 1–2 · 8:50/9:00 */
+  --tone-morning-2: #F5F6FB;  /* stop 3 · 10:30 */
+  --tone-noon: #FFFFFF;       /* stop 4 · 12:00 */
+  --tone-afternoon: #F1F2F5;  /* stop 5 · 3:00 */
   --tone-night: #0B1426;      /* stop 6 · Annual Day */
-  --tone-latesun: #E9A86A;    /* stop 7 · 4:10 — navy + ink-soft text ONLY */
-  --tone-dusk: #3B2F57;       /* closing line */
+  --tone-latesun: #EEF0FF;    /* stop 7 · 4:10 — navy + ink-soft text ONLY */
+  --tone-dusk: #00127A;       /* closing line */
 
   /* category dots = the logo's dots, mapped to the pillars (brief §2.2) */
   --cat-faith: var(--rw-emerald);
@@ -251,10 +251,10 @@ html[lang="ta"] .btn, html[lang="ta"] .chip, html[lang="ta"] .plate { letter-spa
 .btn .ic { width: 20px; height: 20px; }
 .btn .arr { display: inline-block; transition: transform 160ms var(--ease); }
 .btn:hover .arr { transform: translateX(3px); }
-.btn--primary { --btn-bg: var(--rw-navy); --btn-fg: var(--rw-ivory); --btn-bd: var(--rw-navy); }
-.btn--primary:hover { --btn-bg: var(--rw-navy-600); --btn-bd: var(--rw-navy-600); }
-.on-dark .btn--primary { --btn-bg: var(--rw-gold); --btn-fg: var(--rw-navy); --btn-bd: var(--rw-gold); }
-.on-dark .btn--primary:hover { --btn-bg: #D4B371; --btn-bd: #D4B371; }
+.btn--primary { --btn-bg: var(--rw-blue); --btn-fg: var(--rw-white); --btn-bd: var(--rw-blue); }
+.btn--primary:hover { --btn-bg: #0000C2; --btn-bd: #0000C2; }
+.on-dark .btn--primary { --btn-bg: var(--rw-white); --btn-fg: var(--rw-blue); --btn-bd: var(--rw-white); }
+.on-dark .btn--primary:hover { --btn-bg: var(--rw-blue-50); --btn-bd: var(--rw-blue-50); }
 .btn--secondary { --btn-bg: transparent; --btn-fg: var(--fg); --btn-bd: var(--fg); }
 .btn--secondary:hover { --btn-bg: color-mix(in srgb, var(--fg) 8%, transparent); }
 .btn--wa { --btn-bg: var(--rw-emerald); --btn-fg: var(--rw-ivory); --btn-bd: var(--rw-emerald); }
@@ -291,7 +291,7 @@ html[data-calm] :is(.btn, .tool, .filter, .ask__a, .chip-more, .seg > button, .o
 .seg [data-pref-size="xl"] { font-size: 1.25rem; }
 .on-dark .seg { background: rgb(250 249 245 / .1); }
 .on-dark .seg > button, .on-dark .seg > a, .on-dark .seg > label { color: var(--rw-ivory); }
-.on-dark .seg > [aria-pressed="true"], .on-dark .seg > [aria-current="true"] { background: var(--rw-gold); color: var(--rw-navy); }
+.on-dark .seg > [aria-pressed="true"], .on-dark .seg > [aria-current="true"] { background: var(--rw-white); color: var(--rw-navy); }
 
 /* switches */
 .switch { display: flex; gap: 0.85rem; align-items: flex-start; margin-top: 0.9rem; cursor: pointer; line-height: 1.35; position: relative; }
@@ -381,7 +381,7 @@ html[data-tone="afternoon"] .hdr { --hdr-bg: var(--tone-afternoon); }
 html[data-tone="latesun"] .hdr { --hdr-bg: var(--tone-latesun); }
 html[data-tone="night"] .hdr, html[data-tone="dusk"] .hdr { --hdr-bg: var(--tone-night); --hdr-fg: var(--rw-ivory); --hdr-line: rgb(250 249 245 / .12); --focus: var(--rw-gold-300); }
 html[data-tone="dusk"] .hdr { --hdr-bg: var(--tone-dusk); }
-html[data-tone="night"] .hdr .btn--primary, html[data-tone="dusk"] .hdr .btn--primary { --btn-bg: var(--rw-gold); --btn-fg: var(--rw-navy); --btn-bd: var(--rw-gold); }
+html[data-tone="night"] .hdr .btn--primary, html[data-tone="dusk"] .hdr .btn--primary { --btn-bg: var(--rw-white); --btn-fg: var(--rw-blue); --btn-bd: var(--rw-white); }
 
 /* Aa popover */
 .aa { position: relative; }
@@ -989,4 +989,31 @@ html[data-review] .rw-flash { outline: 4px solid var(--rw-blue) !important; outl
   .strip, .hdr__nav, .hdr__tools, .qbar, .ovl, .toast, .skip, .rw-reviewbar { display: none !important; }
   .hdr { position: static; box-shadow: none; }
   body { background: #fff; }
+}
+
+/* ------------------------------------------------- 20. BRAND (logo pass) -- */
+/* The school's own logo (assets/brand/, unchanged artwork, only resized) beside the wordmark.
+   Colours: logo blue #0000FF and logo red #FF0000 sampled from the supplied file; see the tokens at the top. */
+.brand { display: inline-grid; grid-template-columns: auto auto; grid-template-rows: auto auto; column-gap: 10px; row-gap: 4px; align-content: center; }
+.brand__logo { grid-row: 1 / 3; align-self: center; width: 46px; height: auto; border-radius: 10px; box-shadow: 0 0 0 1px rgb(16 29 53 / .08); }
+.brand__name { align-self: end; }
+.brand__sub { align-self: start; }
+.hdr .brand__name { color: var(--hdr-fg, var(--rw-navy)); }
+html:not([data-tone="night"]):not([data-tone="dusk"]) .hdr .brand__sub { color: var(--rw-red-ink); }
+.foot .brand__logo { width: 64px; border-radius: 12px; box-shadow: none; }
+@media (max-width: 767.98px) { .brand__logo { width: 40px; } .brand { column-gap: 8px; } }
+/* header: a quiet blue rule under the bar; the nav's current page gets a red underline */
+.hdr { box-shadow: 0 1px 0 var(--hdr-line, var(--rw-hair)), 0 10px 24px -22px rgb(0 0 40 / .5); }
+.hdr__nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--rw-red); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+/* home: scroll progress, a thin line in the logo's red and blue along the header's bottom edge.
+   Driven by the browser's own scroll timeline (no script); browsers without it simply show no line. */
+@supports (animation-timeline: scroll()) {
+  body[data-page="home"] .hdr::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none;
+    background: linear-gradient(90deg, var(--rw-blue), var(--rw-blue) 70%, var(--rw-red));
+    transform-origin: 0 50%; transform: scaleX(0);
+    animation: rw-progress linear both; animation-timeline: scroll(root block);
+  }
+  @keyframes rw-progress { to { transform: scaleX(1); } }
+  html[data-calm] body[data-page="home"] .hdr::after { display: none; }
 }

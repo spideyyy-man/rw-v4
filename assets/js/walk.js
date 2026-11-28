@@ -93,7 +93,37 @@
     'v02-class-girls-desks': { x: 25, y: 50 } };
   /* lengths, in stage heights. No page-length budget any more (6 Nov: the walk is a film scrubbed by the
      thumb, so every clip keeps its full 1.0–1.6 stage heights); budget stays as a guard only. */
-  const LEN = { clipMin: 1.0, clipMax: 1.6, clipBase: 0.75, clipPerSec: 0.13, still: 0.58, stillPair: 0.48, lead: 0.24, xfade: 0.14, budget: Infinity, clipFloor: 1.0, stillFloor: 0.38 };
+  const LEN = { clipMin: 1.0, clipMax: 1.6, clipBase: 0.75, clipPerSec: 0.13, still: 0.66, stillPair: 0.56, lead: 0.24, xfade: 0.36, budget: Infinity, clipFloor: 1.0, stillFloor: 0.38 };
+
+  /* how one shot hands over to the next (brand pass, Nov 2026): one family per stop, so no two stops move
+     alike: [entering the stop, then the moves inside it in order]. Every value is a function of the scroll
+     position only, so scrolling back plays the move backwards. Transform, opacity and one clip-path only. */
+  const FAM = [
+    ['fade', ['rise', 'zoom', 'pass', 'zoom']],   /* gate: the steps rise, the camera walks on through the gate */
+    ['zoom', ['pass']],                            /* corridor: through the door, then the poster passes along the wall */
+    ['slide', ['pass', 'iris']],                   /* Qur'an class: girls' room from the left, boys' from the right, the hands open */
+    ['rise', ['rise']],                            /* classroom: pictures laid on a stack */
+    ['track', ['track']],                          /* ground: a strip of film moving sideways */
+    ['spot', ['zoom', 'dip', 'pass']],             /* hall: a circle of light, toward the doors, a dip to dark, the performances */
+    ['iris', ['rise', 'zoom', 'zoom']]             /* gate again: a window opens on the late afternoon */
+  ];
+  function famOf(inc, out) { const f = FAM[inc.s] || ['fade', ['fade']]; if (!out || inc.s !== out.s) return f[0]; const a = f[1]; return a[Math.min(a.length - 1, Math.max(0, inc.ks - 1))]; }
+  /* u: 0 → 1 across the hand-over. Returns the incoming (i, it, ic) and outgoing (o, ot) opacity, transform, clip. */
+  function famFx(fam, u, soft) {
+    const e = 1 - (1 - u) * (1 - u), r = 1 - e, a = soft ? 0.5 : 1;   /* the first notch moves most; phones turn half as far */
+    const pc = (v) => (v * 100).toFixed(2) + '%';
+    switch (fam) {
+      case 'zoom': return { i: clamp(u * 1.7, 0, 1), it: 'scale(' + (1.16 - 0.16 * e).toFixed(4) + ')', o: 1, ot: 'scale(' + (1 + 0.2 * e).toFixed(4) + ')' };
+      case 'pass': return { i: 1, it: 'translate3d(' + pc(r * 1.04) + ',0,0) rotateY(' + (-r * 16 * a).toFixed(2) + 'deg)', o: 1 - 0.3 * e, ot: 'translate3d(' + pc(-e * 0.16) + ',0,0) scale(' + (1 - 0.05 * e).toFixed(4) + ')' };
+      case 'slide': return { i: 1, it: 'translate3d(' + pc(-r * 1.04) + ',0,0) rotateY(' + (r * 16 * a).toFixed(2) + 'deg)', o: 1 - 0.3 * e, ot: 'translate3d(' + pc(e * 0.16) + ',0,0) scale(' + (1 - 0.05 * e).toFixed(4) + ')' };
+      case 'rise': return { i: 1, it: 'translate3d(0,' + pc(r * 1.02) + ',0) rotate(' + (-r * 2.5 * a).toFixed(2) + 'deg)', o: 1 - 0.4 * e, ot: 'scale(' + (1 - 0.06 * e).toFixed(4) + ')' };
+      case 'track': return { i: 1, it: 'translate3d(' + pc(r) + ',0,0)', o: 1, ot: 'translate3d(' + pc(-e * 0.7) + ',0,0)' };
+      case 'iris': return { i: 1, it: 'scale(' + (1.12 - 0.12 * e).toFixed(4) + ')', ic: 'inset(' + pc(r * 0.3) + ' ' + pc(r * 0.34) + ' round ' + (r * 28).toFixed(1) + 'px)', o: 1, ot: 'scale(' + (1 + 0.06 * e).toFixed(4) + ')' };
+      case 'spot': return { i: 1, it: 'scale(' + (1.08 - 0.08 * e).toFixed(4) + ')', ic: 'circle(' + pc(e * 0.8) + ' at 50% 55%)', o: 1 - 0.75 * e, ot: '' };
+      case 'dip': return { i: clamp(u * 2 - 1, 0, 1), it: '', o: 1 - clamp(u * 2, 0, 1), ot: '' };
+      default: return { i: u, it: '', o: 1, ot: '' };
+    }
+  }
 
   /* -------------------------------------------------------------- elements -- */
   const stage = $('[data-stage]', walkEl), track = $('[data-track]', walkEl);
@@ -251,6 +281,7 @@
       const len = Math.round(lens[j] * unit);
       const sh = Object.assign(x, { y0: y, len: len, y1: y + len, k: j }); y += len; return sh;
     });
+    SHOTS.forEach((x, j) => { x.ks = j > 0 && SHOTS[j - 1].s === x.s ? SHOTS[j - 1].ks + 1 : 0; });
     D = y;
     X = Math.round(LEN.xfade * unit);
     /* the words: from the stop's first beat shot to its last shot */
@@ -268,7 +299,7 @@
       body.forEach((x) => { if (x.span > 1) for (let q = 1; q < x.span; q++) { const bb = x.b + q; if (bb <= beatsN) beats[bb - 1] = Math.round(x.y0 + x.len * q / x.span); } });
       for (let b = 1; b < beats.length; b++) if (beats[b] < beats[b - 1]) beats[b] = beats[b - 1];
       const lead = body.length && body[0].lead ? Math.round(LEN.lead * unit) : 0;
-      const inA = i === 0 ? -1e9 : a0 + lead + Math.round(0.04 * unit), inB = i === 0 ? -1e9 + 1 : inA + Math.round(0.16 * unit);
+      const inA = i === 0 ? -1e9 : a0 + lead + Math.round(0.12 * unit), inB = i === 0 ? -1e9 + 1 : inA + Math.round(0.22 * unit);
       const last = i === S.length - 1;
       const outB = last ? 1e12 : z - Math.round(0.03 * unit), outA = last ? 1e12 - 1 : outB - Math.round(0.16 * unit);
       return { inA: inA, inB: inB, outA: outA, outB: outB, beats: beats, turns: TURNS[i], approach: appr.length ? [appr[0].y0, appr[appr.length - 1].y1] : null, a0: a0, z: z };
@@ -702,8 +733,14 @@
     let guard = 0;
     for (let j = top; j > 0 && guard < 4; j--, guard++) { const x = SHOTS[j]; if (isReady(x)) break; vis[j - 1] = 1; }
     if (!isReady(SHOTS[top]) && top === 0) vis[0] = 1;
+    /* the hand-over between the shot coming in and the one under it */
+    const TR = topOp < 1 && top > 0 ? famFx(famOf(SHOTS[top], SHOTS[top - 1]), topOp, G.mode !== 'wide') : null;
+    if (TR) { vis[top] = TR.i; vis[top - 1] = TR.o; }
     SHOTS.forEach((x, j) => {
       const op = vis[j];
+      const lt = TR && j === top ? TR.it : (TR && j === top - 1 ? TR.ot : ''), lc = TR && j === top ? (TR.ic || '') : '';
+      if (lt !== x.lt) { x.lt = lt; x.el.style.transform = lt; }
+      if (lc !== x.lc) { x.lc = lc; x.el.style.clipPath = lc; }
       if (op == null) { if (x.vis) { x.vis = false; x.el.classList.remove('is-vis'); x.op = -1; } return; }
       if (!x.vis) { x.vis = true; x.el.classList.add('is-vis'); }
       if (Math.abs(op - x.op) > 0.002 || force) { x.op = op; x.el.style.opacity = op >= 0.999 ? '' : op.toFixed(3); }
@@ -714,7 +751,7 @@
       if (x.kind === 'clip') {
         if (x.p && x.p.n) x.p.render(t);
         if (!(x.p && x.p.index >= 0) && started) posterFor(x);
-        const s = 1 + 0.035 * t;
+        const s = 1 + 0.07 * t;
         const tf = 'scale(' + s.toFixed(4) + ')';
         if (tf !== x.tf) { x.tf = tf; x.el.__cam.style.transform = tf; }
       } else if (PH) {
@@ -753,9 +790,14 @@
             const from = g[1] > r[0] ? q.beats[g[1] - 1] : -1e12, to = g[2] < r[1] ? q.beats[g[2]] : 1e13;
             const o = Math.min(ramp(from, from + F, y), 1 - ramp(to - F, to, y));
             if (g[0].__o !== o) { g[0].__o = o; g[0].style.opacity = o >= 0.999 ? '' : o.toFixed(3); g[0].classList.toggle('is-hid', o <= 0.001); }
+            /* a line that arrives at a beat reveals its words with its own progress; the rest follow the panel's */
+            const gp = from < -1e11 ? -1 : ramp(from, from + 2.5 * F, y);
+            if (g[0].__gp !== gp) { g[0].__gp = gp; if (gp < 0) g[0].style.removeProperty('--p'); else g[0].style.setProperty('--p', gp.toFixed(3)); }
           });
         }
       }
+      const pin = q ? ramp(q.inA, q.inB + Math.round(0.2 * unit), y) : 0;
+      if (pin !== a.__pin) { a.__pin = pin; a.style.setProperty('--p', pin.toFixed(3)); }
       if (Math.abs(op - a.__op) > 0.002 || force) {
         a.__op = op;
         a.classList.toggle('is-on', op > 0.001);
@@ -789,7 +831,7 @@
     const gone = y > D + G.H - 8;
     setTone(gone ? (sy + (G.hh || 0) + 2 >= footAbs ? 'night' : (sy + (G.hh || 0) + 2 >= closeAbs ? 'dusk' : 'latesun')) : (y < -2 ? S[0].tone : tone));
     setCurrent(cur);
-    if (G.mode === 'wide') setClock(cur, rposAt(y));
+    /* the height ruler is gone from the page (brand pass): no clock to move */
     loadAround(yy);
   }
   function isReady(x) {
@@ -815,7 +857,6 @@
     walkEl.classList.toggle('is-inview', inView);
     setCurrent(cur);
     ruler.setAttribute('data-tone', S[cur].tone);
-    if (G.wide) setClock(cur, S[cur].ri);
     const under = hdrH() + 2;
     let tone = null;
     ARTS.forEach((a, i) => { const r = a.getBoundingClientRect(); if (r.top <= under && r.bottom > under) tone = S[i].tone; });
@@ -963,7 +1004,18 @@
     if (was != null && G.mode !== 'flat') scrollToY(trackAbs + was * D); else scrollToY(y);
     frame();
   };
-  RW.on('lang', () => { syncTexts(); describeExtra(); layout(); });
+  /* the headline and each stop's line arrive word by word (CSS reads --i, --n and the panel's --p) */
+  function splitWords() {
+    $$('.home-h1, .home-line', walkEl).forEach((el) => {
+      if (el.children.length || !el.textContent.trim()) return;
+      const words = el.textContent.trim().split(/\s+/);
+      el.textContent = '';
+      words.forEach((wd, n) => { if (n) el.appendChild(d.createTextNode(' ')); const sp = d.createElement('span'); sp.className = 'w'; sp.style.setProperty('--i', n); sp.textContent = wd; el.appendChild(sp); });
+      el.style.setProperty('--n', words.length);
+    });
+  }
+  splitWords();
+  RW.on('lang', () => { splitWords(); syncTexts(); describeExtra(); layout(); });
   RW.on('fonts', relayout);
   RW.on('prefs', relayout);
   let rz = 0;
