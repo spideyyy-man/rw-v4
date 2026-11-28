@@ -130,3 +130,8 @@ html[lang="ta"] .home-close__h:not([lang="en"]) { font-size: clamp(2rem, 1.4rem 
   body[data-page="home"] .brand__sub { display: none; }
   body[data-page="home"] .brand { grid-template-rows: auto; row-gap: 0; }
 }
+
+/* smoothness: the layers on screen and the words of the panel in view are composited ahead of their move,
+   so the first frame of a hand-over or a word reveal does not stall on a repaint */
+.is-walk .home-layer.is-vis { will-change: transform, opacity; }
+.is-walk .home-stop.is-on .w { will-change: transform, opacity; }

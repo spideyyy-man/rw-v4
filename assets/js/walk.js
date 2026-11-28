@@ -110,7 +110,7 @@
   function famOf(inc, out) { const f = FAM[inc.s] || ['fade', ['fade']]; if (!out || inc.s !== out.s) return f[0]; const a = f[1]; return a[Math.min(a.length - 1, Math.max(0, inc.ks - 1))]; }
   /* u: 0 → 1 across the hand-over. Returns the incoming (i, it, ic) and outgoing (o, ot) opacity, transform, clip. */
   function famFx(fam, u, soft) {
-    const e = 1 - (1 - u) * (1 - u), r = 1 - e, a = soft ? 0.5 : 1;   /* the first notch moves most; phones turn half as far */
+    const e = u * u * (3 - 2 * u), r = 1 - e, a = soft ? 0.5 : 1;     /* eases in and out; phones turn half as far */
     const pc = (v) => (v * 100).toFixed(2) + '%';
     switch (fam) {
       case 'zoom': return { i: clamp(u * 1.7, 0, 1), it: 'scale(' + (1.16 - 0.16 * e).toFixed(4) + ')', o: 1, ot: 'scale(' + (1 + 0.2 * e).toFixed(4) + ')' };
@@ -713,10 +713,23 @@
     return t;
   }
 
-  /* one frame of the scene: everything below is a function of the scroll position y */
+  /* the scene follows the scroll position through a short glide (time constant TAU ms), so a wheel notch
+     of ~100 px plays out over a few frames instead of jumping. It always settles exactly on the scroll
+     position, so the scene is still a function of where the page is once it comes to rest, and scrolling
+     back plays everything backwards. Jumps (stop list, skip, Walk on) snap. Calm never gets here (flat). */
+  let vy = null, vT = 0, settled = false;
+  function smoothY() {
+    const tgt = w.scrollY, now = performance.now(), TAU = G.mode === 'wide' ? 110 : 75;
+    if (vy == null || Math.abs(tgt - vy) > unit * 2.5) vy = tgt;
+    else { const dt = Math.min(64, Math.max(1, now - (vT || now - 16))); vy += (tgt - vy) * (1 - Math.exp(-dt / TAU)); if (Math.abs(tgt - vy) < 0.35) { vy = tgt; settled = true; } }
+    vT = now;
+    return vy;
+  }
+  /* one frame of the scene: everything below is a function of the (glided) scroll position y */
   function paint(force) {
     if (G.mode === 'flat' || !SHOTS.length) return;
-    const y = curYAt(w.scrollY);
+    const y = curYAt(smoothY());
+    if (settled) { settled = false; force = true; }   /* the glide has landed: write every value exactly once */
     const yy = clamp(y, 0, D);
     /* pictures: the shot at y, the one fading in over it, and (while a clip is not in yet) the one before */
     const k = shotAt(yy);
@@ -846,6 +859,8 @@
   function frame() {
     if (G.mode === 'flat') { flatFrame(); return; }
     paint(false);
+    /* still gliding toward the scroll position: one more frame */
+    if (vy !== w.scrollY && !raf) raf = requestAnimationFrame(() => { raf = 0; frame(); });
   }
   /* flat layout: the ruler marker / header chip jump to the stop in view; the header follows its tone */
   function flatFrame() {
@@ -876,7 +891,7 @@
   }
   w.addEventListener('scroll', onScroll, { passive: true });
 
-  function scrollToY(y) { w.scrollTo({ top: Math.max(0, Math.round(y)), left: 0, behavior: 'instant' }); }
+  function scrollToY(y) { vy = null; w.scrollTo({ top: Math.max(0, Math.round(y)), left: 0, behavior: 'instant' }); }
   function heading(i) { return $('#stop-' + (i + 1) + '-h'); }
   function jumpTo(i, focus) {
     cancelAnim(); closeList(false);
